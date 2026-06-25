@@ -1,0 +1,1759 @@
+{
+  "meta": {
+    "achados": 78,
+    "nos": 38,
+    "arestas": 116,
+    "comunidades": 5,
+    "modularidade": 0.367
+  },
+  "nos": [
+    {
+      "id": "PROG::BPC",
+      "rotulo": "BPC",
+      "tipo": "programa",
+      "comunidade": 0,
+      "centralidade_grau": 0.27,
+      "centralidade_intermediacao": 0.016
+    },
+    {
+      "id": "ORG::INSS",
+      "rotulo": "INSS",
+      "tipo": "orgao",
+      "comunidade": 0,
+      "centralidade_grau": 0.216,
+      "centralidade_intermediacao": 0.093
+    },
+    {
+      "id": "TEMA::Integracao & Qualidade de Dados",
+      "rotulo": "Integracao & Qualidade de Dados",
+      "tipo": "tema",
+      "comunidade": 0,
+      "centralidade_grau": 0.351,
+      "centralidade_intermediacao": 0.113
+    },
+    {
+      "id": "ORG::SNAS",
+      "rotulo": "SNAS",
+      "tipo": "orgao",
+      "comunidade": 0,
+      "centralidade_grau": 0.081,
+      "centralidade_intermediacao": 0.012
+    },
+    {
+      "id": "TEMA::Governanca & Controle Interno",
+      "rotulo": "Governanca & Controle Interno",
+      "tipo": "tema",
+      "comunidade": 2,
+      "centralidade_grau": 0.514,
+      "centralidade_intermediacao": 0.209
+    },
+    {
+      "id": "ORG::Min. Cidadania",
+      "rotulo": "Min. Cidadania",
+      "tipo": "orgao",
+      "comunidade": 0,
+      "centralidade_grau": 0.162,
+      "centralidade_intermediacao": 0.004
+    },
+    {
+      "id": "TEMA::Elegibilidade & Conceitos",
+      "rotulo": "Elegibilidade & Conceitos",
+      "tipo": "tema",
+      "comunidade": 3,
+      "centralidade_grau": 0.27,
+      "centralidade_intermediacao": 0.068
+    },
+    {
+      "id": "TEMA::Operacionalizacao & Atendimento",
+      "rotulo": "Operacionalizacao & Atendimento",
+      "tipo": "tema",
+      "comunidade": 0,
+      "centralidade_grau": 0.135,
+      "centralidade_intermediacao": 0.008
+    },
+    {
+      "id": "TEMA::Seguranca Cibernetica & Riscos",
+      "rotulo": "Seguranca Cibernetica & Riscos",
+      "tipo": "tema",
+      "comunidade": 2,
+      "centralidade_grau": 0.135,
+      "centralidade_intermediacao": 0.048
+    },
+    {
+      "id": "ORG::CGU",
+      "rotulo": "CGU",
+      "tipo": "orgao",
+      "comunidade": 3,
+      "centralidade_grau": 0.162,
+      "centralidade_intermediacao": 0.078
+    },
+    {
+      "id": "TEMA::Cobertura, Focalizacao & Equidade",
+      "rotulo": "Cobertura, Focalizacao & Equidade",
+      "tipo": "tema",
+      "comunidade": 4,
+      "centralidade_grau": 0.189,
+      "centralidade_intermediacao": 0.034
+    },
+    {
+      "id": "PROG::MAC-Saude",
+      "rotulo": "MAC-Saude",
+      "tipo": "programa",
+      "comunidade": 4,
+      "centralidade_grau": 0.081,
+      "centralidade_intermediacao": 0.006
+    },
+    {
+      "id": "ORG::Min. Saude",
+      "rotulo": "Min. Saude",
+      "tipo": "orgao",
+      "comunidade": 4,
+      "centralidade_grau": 0.189,
+      "centralidade_intermediacao": 0.061
+    },
+    {
+      "id": "TEMA::Monitoramento, Avaliacao & Impacto",
+      "rotulo": "Monitoramento, Avaliacao & Impacto",
+      "tipo": "tema",
+      "comunidade": 4,
+      "centralidade_grau": 0.324,
+      "centralidade_intermediacao": 0.088
+    },
+    {
+      "id": "PROG::Bolsa Familia",
+      "rotulo": "Bolsa Familia",
+      "tipo": "programa",
+      "comunidade": 1,
+      "centralidade_grau": 0.27,
+      "centralidade_intermediacao": 0.043
+    },
+    {
+      "id": "TEMA::Condicionalidades & Acompanhamento",
+      "rotulo": "Condicionalidades & Acompanhamento",
+      "tipo": "tema",
+      "comunidade": 1,
+      "centralidade_grau": 0.108,
+      "centralidade_intermediacao": 0.005
+    },
+    {
+      "id": "ORG::Senarc/MC",
+      "rotulo": "Senarc/MC",
+      "tipo": "orgao",
+      "comunidade": 1,
+      "centralidade_grau": 0.081,
+      "centralidade_intermediacao": 0.017
+    },
+    {
+      "id": "TEMA::Financiamento & Gestao Orcamentaria",
+      "rotulo": "Financiamento & Gestao Orcamentaria",
+      "tipo": "tema",
+      "comunidade": 3,
+      "centralidade_grau": 0.324,
+      "centralidade_intermediacao": 0.147
+    },
+    {
+      "id": "ORG::MEC",
+      "rotulo": "MEC",
+      "tipo": "orgao",
+      "comunidade": 1,
+      "centralidade_grau": 0.135,
+      "centralidade_intermediacao": 0.043
+    },
+    {
+      "id": "PROG::PNAE",
+      "rotulo": "PNAE",
+      "tipo": "programa",
+      "comunidade": 3,
+      "centralidade_grau": 0.324,
+      "centralidade_intermediacao": 0.075
+    },
+    {
+      "id": "ORG::FNDE",
+      "rotulo": "FNDE",
+      "tipo": "orgao",
+      "comunidade": 3,
+      "centralidade_grau": 0.135,
+      "centralidade_intermediacao": 0.031
+    },
+    {
+      "id": "TEMA::Transparencia & Controle Social",
+      "rotulo": "Transparencia & Controle Social",
+      "tipo": "tema",
+      "comunidade": 3,
+      "centralidade_grau": 0.081,
+      "centralidade_intermediacao": 0.003
+    },
+    {
+      "id": "ORG::Semag/TCU",
+      "rotulo": "Semag/TCU",
+      "tipo": "orgao",
+      "comunidade": 3,
+      "centralidade_grau": 0.054,
+      "centralidade_intermediacao": 0.007
+    },
+    {
+      "id": "PROG::PREVIDURB",
+      "rotulo": "PREVIDURB",
+      "tipo": "programa",
+      "comunidade": 2,
+      "centralidade_grau": 0.297,
+      "centralidade_intermediacao": 0.096
+    },
+    {
+      "id": "ORG::CMAP",
+      "rotulo": "CMAP",
+      "tipo": "orgao",
+      "comunidade": 2,
+      "centralidade_grau": 0.054,
+      "centralidade_intermediacao": 0.002
+    },
+    {
+      "id": "ORG::Dataprev",
+      "rotulo": "Dataprev",
+      "tipo": "orgao",
+      "comunidade": 0,
+      "centralidade_grau": 0.054,
+      "centralidade_intermediacao": 0.002
+    },
+    {
+      "id": "ORG::Sec. Previdencia/ME",
+      "rotulo": "Sec. Previdencia/ME",
+      "tipo": "orgao",
+      "comunidade": 0,
+      "centralidade_grau": 0.054,
+      "centralidade_intermediacao": 0.0
+    },
+    {
+      "id": "ORG::Previdurb",
+      "rotulo": "Previdurb",
+      "tipo": "orgao",
+      "comunidade": 2,
+      "centralidade_grau": 0.081,
+      "centralidade_intermediacao": 0.02
+    },
+    {
+      "id": "PROG::SISCEAB",
+      "rotulo": "SISCEAB",
+      "tipo": "programa",
+      "comunidade": 2,
+      "centralidade_grau": 0.189,
+      "centralidade_intermediacao": 0.023
+    },
+    {
+      "id": "ORG::Comando da Aeronautica",
+      "rotulo": "Comando da Aeronautica",
+      "tipo": "orgao",
+      "comunidade": 2,
+      "centralidade_grau": 0.108,
+      "centralidade_intermediacao": 0.01
+    },
+    {
+      "id": "ORG::SISCEAB(gestor)",
+      "rotulo": "SISCEAB(gestor)",
+      "tipo": "orgao",
+      "comunidade": 2,
+      "centralidade_grau": 0.054,
+      "centralidade_intermediacao": 0.004
+    },
+    {
+      "id": "PROG::Abono Salarial",
+      "rotulo": "Abono Salarial",
+      "tipo": "programa",
+      "comunidade": 3,
+      "centralidade_grau": 0.27,
+      "centralidade_intermediacao": 0.087
+    },
+    {
+      "id": "ORG::Sec. Trabalho/ME",
+      "rotulo": "Sec. Trabalho/ME",
+      "tipo": "orgao",
+      "comunidade": 3,
+      "centralidade_grau": 0.054,
+      "centralidade_intermediacao": 0.003
+    },
+    {
+      "id": "PROG::APS",
+      "rotulo": "APS",
+      "tipo": "programa",
+      "comunidade": 4,
+      "centralidade_grau": 0.189,
+      "centralidade_intermediacao": 0.021
+    },
+    {
+      "id": "ORG::MC + MEC + MS",
+      "rotulo": "MC + MEC + MS",
+      "tipo": "orgao",
+      "comunidade": 1,
+      "centralidade_grau": 0.108,
+      "centralidade_intermediacao": 0.0
+    },
+    {
+      "id": "TEMA::Outros",
+      "rotulo": "Outros",
+      "tipo": "tema",
+      "comunidade": 4,
+      "centralidade_grau": 0.054,
+      "centralidade_intermediacao": 0.002
+    },
+    {
+      "id": "ORG::UEMS",
+      "rotulo": "UEMS",
+      "tipo": "orgao",
+      "comunidade": 3,
+      "centralidade_grau": 0.054,
+      "centralidade_intermediacao": 0.003
+    },
+    {
+      "id": "ORG::Sec. Fazenda/ME",
+      "rotulo": "Sec. Fazenda/ME",
+      "tipo": "orgao",
+      "comunidade": 2,
+      "centralidade_grau": 0.054,
+      "centralidade_intermediacao": 0.0
+    }
+  ],
+  "arestas": [
+    {
+      "origem": "PROG::BPC",
+      "destino": "ORG::INSS",
+      "peso": 5,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "PROG::BPC",
+      "destino": "TEMA::Integracao & Qualidade de Dados",
+      "peso": 7,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "PROG::BPC",
+      "destino": "ORG::SNAS",
+      "peso": 1,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "PROG::BPC",
+      "destino": "TEMA::Governanca & Controle Interno",
+      "peso": 2,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "PROG::BPC",
+      "destino": "ORG::Min. Cidadania",
+      "peso": 2,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "PROG::BPC",
+      "destino": "TEMA::Elegibilidade & Conceitos",
+      "peso": 4,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "PROG::BPC",
+      "destino": "TEMA::Operacionalizacao & Atendimento",
+      "peso": 4,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "PROG::BPC",
+      "destino": "TEMA::Seguranca Cibernetica & Riscos",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "PROG::BPC",
+      "destino": "ORG::CGU",
+      "peso": 1,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "PROG::BPC",
+      "destino": "TEMA::Cobertura, Focalizacao & Equidade",
+      "peso": 3,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "ORG::INSS",
+      "destino": "TEMA::Integracao & Qualidade de Dados",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "ORG::INSS",
+      "destino": "TEMA::Elegibilidade & Conceitos",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "ORG::INSS",
+      "destino": "TEMA::Operacionalizacao & Atendimento",
+      "peso": 5,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "ORG::INSS",
+      "destino": "TEMA::Seguranca Cibernetica & Riscos",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "ORG::INSS",
+      "destino": "TEMA::Governanca & Controle Interno",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "ORG::INSS",
+      "destino": "PROG::PREVIDURB",
+      "peso": 1,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "ORG::INSS",
+      "destino": "TEMA::Monitoramento, Avaliacao & Impacto",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Integracao & Qualidade de Dados",
+      "destino": "ORG::SNAS",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Integracao & Qualidade de Dados",
+      "destino": "ORG::Min. Cidadania",
+      "peso": 2,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Integracao & Qualidade de Dados",
+      "destino": "PROG::Bolsa Familia",
+      "peso": 5,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Integracao & Qualidade de Dados",
+      "destino": "PROG::PNAE",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Integracao & Qualidade de Dados",
+      "destino": "PROG::PREVIDURB",
+      "peso": 5,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Integracao & Qualidade de Dados",
+      "destino": "ORG::Dataprev",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Integracao & Qualidade de Dados",
+      "destino": "ORG::Sec. Previdencia/ME",
+      "peso": 2,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Integracao & Qualidade de Dados",
+      "destino": "PROG::SISCEAB",
+      "peso": 2,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Integracao & Qualidade de Dados",
+      "destino": "ORG::MC + MEC + MS",
+      "peso": 2,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Integracao & Qualidade de Dados",
+      "destino": "PROG::APS",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Integracao & Qualidade de Dados",
+      "destino": "PROG::Abono Salarial",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "ORG::SNAS",
+      "destino": "TEMA::Governanca & Controle Interno",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Governanca & Controle Interno",
+      "destino": "PROG::MAC-Saude",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Governanca & Controle Interno",
+      "destino": "ORG::Min. Saude",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Governanca & Controle Interno",
+      "destino": "PROG::Bolsa Familia",
+      "peso": 4,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Governanca & Controle Interno",
+      "destino": "ORG::Min. Cidadania",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Governanca & Controle Interno",
+      "destino": "ORG::MEC",
+      "peso": 2,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Governanca & Controle Interno",
+      "destino": "PROG::PNAE",
+      "peso": 3,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Governanca & Controle Interno",
+      "destino": "ORG::CGU",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Governanca & Controle Interno",
+      "destino": "PROG::PREVIDURB",
+      "peso": 6,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Governanca & Controle Interno",
+      "destino": "ORG::CMAP",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Governanca & Controle Interno",
+      "destino": "ORG::Previdurb",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Governanca & Controle Interno",
+      "destino": "PROG::SISCEAB",
+      "peso": 5,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Governanca & Controle Interno",
+      "destino": "ORG::Comando da Aeronautica",
+      "peso": 2,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Governanca & Controle Interno",
+      "destino": "ORG::MC + MEC + MS",
+      "peso": 2,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Governanca & Controle Interno",
+      "destino": "PROG::APS",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Governanca & Controle Interno",
+      "destino": "PROG::Abono Salarial",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Governanca & Controle Interno",
+      "destino": "ORG::Sec. Fazenda/ME",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "ORG::Min. Cidadania",
+      "destino": "TEMA::Elegibilidade & Conceitos",
+      "peso": 2,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "ORG::Min. Cidadania",
+      "destino": "PROG::Bolsa Familia",
+      "peso": 2,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "ORG::Min. Cidadania",
+      "destino": "TEMA::Monitoramento, Avaliacao & Impacto",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Elegibilidade & Conceitos",
+      "destino": "ORG::CGU",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Elegibilidade & Conceitos",
+      "destino": "PROG::PNAE",
+      "peso": 7,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Elegibilidade & Conceitos",
+      "destino": "ORG::FNDE",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Elegibilidade & Conceitos",
+      "destino": "PROG::Abono Salarial",
+      "peso": 4,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Elegibilidade & Conceitos",
+      "destino": "ORG::Sec. Trabalho/ME",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Elegibilidade & Conceitos",
+      "destino": "PROG::Bolsa Familia",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Elegibilidade & Conceitos",
+      "destino": "ORG::UEMS",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Operacionalizacao & Atendimento",
+      "destino": "PROG::PNAE",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Operacionalizacao & Atendimento",
+      "destino": "PROG::PREVIDURB",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Operacionalizacao & Atendimento",
+      "destino": "PROG::Abono Salarial",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Seguranca Cibernetica & Riscos",
+      "destino": "PROG::SISCEAB",
+      "peso": 7,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Seguranca Cibernetica & Riscos",
+      "destino": "ORG::Comando da Aeronautica",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Seguranca Cibernetica & Riscos",
+      "destino": "ORG::SISCEAB(gestor)",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "ORG::CGU",
+      "destino": "TEMA::Cobertura, Focalizacao & Equidade",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "ORG::CGU",
+      "destino": "PROG::PNAE",
+      "peso": 1,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "ORG::CGU",
+      "destino": "TEMA::Transparencia & Controle Social",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Cobertura, Focalizacao & Equidade",
+      "destino": "PROG::PNAE",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Cobertura, Focalizacao & Equidade",
+      "destino": "PROG::PREVIDURB",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Cobertura, Focalizacao & Equidade",
+      "destino": "PROG::APS",
+      "peso": 3,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Cobertura, Focalizacao & Equidade",
+      "destino": "ORG::Min. Saude",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Cobertura, Focalizacao & Equidade",
+      "destino": "PROG::Abono Salarial",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "PROG::MAC-Saude",
+      "destino": "ORG::Min. Saude",
+      "peso": 1,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "PROG::MAC-Saude",
+      "destino": "TEMA::Monitoramento, Avaliacao & Impacto",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "ORG::Min. Saude",
+      "destino": "TEMA::Monitoramento, Avaliacao & Impacto",
+      "peso": 3,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "ORG::Min. Saude",
+      "destino": "PROG::APS",
+      "peso": 4,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "ORG::Min. Saude",
+      "destino": "TEMA::Outros",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "ORG::Min. Saude",
+      "destino": "TEMA::Financiamento & Gestao Orcamentaria",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Monitoramento, Avaliacao & Impacto",
+      "destino": "PROG::PNAE",
+      "peso": 2,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Monitoramento, Avaliacao & Impacto",
+      "destino": "ORG::FNDE",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Monitoramento, Avaliacao & Impacto",
+      "destino": "PROG::SISCEAB",
+      "peso": 2,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Monitoramento, Avaliacao & Impacto",
+      "destino": "PROG::APS",
+      "peso": 2,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Monitoramento, Avaliacao & Impacto",
+      "destino": "PROG::Bolsa Familia",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Monitoramento, Avaliacao & Impacto",
+      "destino": "ORG::MEC",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Monitoramento, Avaliacao & Impacto",
+      "destino": "PROG::PREVIDURB",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Monitoramento, Avaliacao & Impacto",
+      "destino": "PROG::Abono Salarial",
+      "peso": 3,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "PROG::Bolsa Familia",
+      "destino": "TEMA::Condicionalidades & Acompanhamento",
+      "peso": 6,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "PROG::Bolsa Familia",
+      "destino": "ORG::Senarc/MC",
+      "peso": 1,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "PROG::Bolsa Familia",
+      "destino": "TEMA::Financiamento & Gestao Orcamentaria",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "PROG::Bolsa Familia",
+      "destino": "ORG::MEC",
+      "peso": 1,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "PROG::Bolsa Familia",
+      "destino": "ORG::MC + MEC + MS",
+      "peso": 3,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "TEMA::Condicionalidades & Acompanhamento",
+      "destino": "ORG::Senarc/MC",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Condicionalidades & Acompanhamento",
+      "destino": "ORG::MEC",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Condicionalidades & Acompanhamento",
+      "destino": "ORG::MC + MEC + MS",
+      "peso": 2,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "ORG::Senarc/MC",
+      "destino": "TEMA::Financiamento & Gestao Orcamentaria",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Financiamento & Gestao Orcamentaria",
+      "destino": "PROG::PNAE",
+      "peso": 3,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Financiamento & Gestao Orcamentaria",
+      "destino": "ORG::FNDE",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Financiamento & Gestao Orcamentaria",
+      "destino": "ORG::Semag/TCU",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Financiamento & Gestao Orcamentaria",
+      "destino": "PROG::PREVIDURB",
+      "peso": 2,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Financiamento & Gestao Orcamentaria",
+      "destino": "ORG::Previdurb",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Financiamento & Gestao Orcamentaria",
+      "destino": "PROG::SISCEAB",
+      "peso": 1,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Financiamento & Gestao Orcamentaria",
+      "destino": "ORG::Comando da Aeronautica",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "TEMA::Financiamento & Gestao Orcamentaria",
+      "destino": "PROG::APS",
+      "peso": 3,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "TEMA::Financiamento & Gestao Orcamentaria",
+      "destino": "PROG::Abono Salarial",
+      "peso": 2,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "ORG::MEC",
+      "destino": "PROG::PNAE",
+      "peso": 1,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "PROG::PNAE",
+      "destino": "ORG::FNDE",
+      "peso": 2,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "PROG::PNAE",
+      "destino": "TEMA::Transparencia & Controle Social",
+      "peso": 4,
+      "tipo": "prog-tema"
+    },
+    {
+      "origem": "PROG::PNAE",
+      "destino": "ORG::Semag/TCU",
+      "peso": 1,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "ORG::FNDE",
+      "destino": "TEMA::Transparencia & Controle Social",
+      "peso": 1,
+      "tipo": "org-tema"
+    },
+    {
+      "origem": "PROG::PREVIDURB",
+      "destino": "ORG::CMAP",
+      "peso": 1,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "PROG::PREVIDURB",
+      "destino": "ORG::Dataprev",
+      "peso": 1,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "PROG::PREVIDURB",
+      "destino": "ORG::Sec. Previdencia/ME",
+      "peso": 2,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "PROG::PREVIDURB",
+      "destino": "ORG::Previdurb",
+      "peso": 1,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "PROG::SISCEAB",
+      "destino": "ORG::Comando da Aeronautica",
+      "peso": 2,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "PROG::SISCEAB",
+      "destino": "ORG::SISCEAB(gestor)",
+      "peso": 1,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "PROG::Abono Salarial",
+      "destino": "ORG::Sec. Trabalho/ME",
+      "peso": 1,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "PROG::Abono Salarial",
+      "destino": "ORG::UEMS",
+      "peso": 1,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "PROG::Abono Salarial",
+      "destino": "ORG::Sec. Fazenda/ME",
+      "peso": 1,
+      "tipo": "prog-org"
+    },
+    {
+      "origem": "PROG::APS",
+      "destino": "TEMA::Outros",
+      "peso": 1,
+      "tipo": "prog-tema"
+    }
+  ],
+  "achados_classificados": [
+    {
+      "idx": 0,
+      "programa": "BPC",
+      "orgao": "INSS",
+      "temas": [
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "Ausência de atualização em tempo real do CadÚnico"
+    },
+    {
+      "idx": 1,
+      "programa": "BPC",
+      "orgao": "SNAS",
+      "temas": [
+        "Integracao & Qualidade de Dados",
+        "Governanca & Controle Interno"
+      ],
+      "problema": "falha na governança"
+    },
+    {
+      "idx": 2,
+      "programa": "BPC",
+      "orgao": "Min. Cidadania",
+      "temas": [
+        "Elegibilidade & Conceitos",
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "Diferença nos conceitos de família entre BPC e CadÚnico"
+    },
+    {
+      "idx": 3,
+      "programa": "BPC",
+      "orgao": null,
+      "temas": [
+        "Elegibilidade & Conceitos"
+      ],
+      "problema": "Definição restritiva do conceito de família no BPC"
+    },
+    {
+      "idx": 4,
+      "programa": "BPC",
+      "orgao": "INSS",
+      "temas": [
+        "Elegibilidade & Conceitos",
+        "Operacionalizacao & Atendimento"
+      ],
+      "problema": "Distorções na concessão do BPC"
+    },
+    {
+      "idx": 5,
+      "programa": "BPC",
+      "orgao": "INSS",
+      "temas": [
+        "Operacionalizacao & Atendimento",
+        "Seguranca Cibernetica & Riscos"
+      ],
+      "problema": "Procedimentos complexos na concessão do BPC"
+    },
+    {
+      "idx": 6,
+      "programa": "BPC",
+      "orgao": "CGU",
+      "temas": [
+        "Cobertura, Focalizacao & Equidade",
+        "Elegibilidade & Conceitos"
+      ],
+      "problema": "Possível subcobertura no âmbito do BPC"
+    },
+    {
+      "idx": 7,
+      "programa": "BPC",
+      "orgao": null,
+      "temas": [
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "Ausência de registro individualizado das pessoas atendidas"
+    },
+    {
+      "idx": 8,
+      "programa": "BPC",
+      "orgao": "Min. Cidadania",
+      "temas": [
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "Diferenciação insuficiente dos dados"
+    },
+    {
+      "idx": 9,
+      "programa": "BPC",
+      "orgao": null,
+      "temas": [
+        "Cobertura, Focalizacao & Equidade",
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "Subestimativa na quantidade de pessoas com deficiência BPC atendidas"
+    },
+    {
+      "idx": 10,
+      "programa": "BPC",
+      "orgao": null,
+      "temas": [
+        "Integracao & Qualidade de Dados",
+        "Cobertura, Focalizacao & Equidade"
+      ],
+      "problema": "Ausência de registro adequado dos serviços socioassistenciais"
+    },
+    {
+      "idx": 11,
+      "programa": "MAC-Saude",
+      "orgao": "Min. Saude",
+      "temas": [
+        "Monitoramento, Avaliacao & Impacto",
+        "Governanca & Controle Interno"
+      ],
+      "problema": "Ausência de controle interno efetivo"
+    },
+    {
+      "idx": 12,
+      "programa": "Bolsa Familia",
+      "orgao": null,
+      "temas": [
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "falha no controle de acesso"
+    },
+    {
+      "idx": 13,
+      "programa": "Bolsa Familia",
+      "orgao": null,
+      "temas": [
+        "Condicionalidades & Acompanhamento",
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "falha na governança"
+    },
+    {
+      "idx": 14,
+      "programa": "Bolsa Familia",
+      "orgao": "Min. Cidadania",
+      "temas": [
+        "Governanca & Controle Interno"
+      ],
+      "problema": "Falha na governança"
+    },
+    {
+      "idx": 15,
+      "programa": "Bolsa Familia",
+      "orgao": "Senarc/MC",
+      "temas": [
+        "Financiamento & Gestao Orcamentaria",
+        "Condicionalidades & Acompanhamento"
+      ],
+      "problema": "ausência de análise e julgamento dos recursos apresentados pelas famílias"
+    },
+    {
+      "idx": 16,
+      "programa": "Bolsa Familia",
+      "orgao": "MEC",
+      "temas": [
+        "Governanca & Controle Interno",
+        "Condicionalidades & Acompanhamento"
+      ],
+      "problema": "Ausência de fluxos formalizados para a participação da alta administração na tomada de decisões sobre condicionalidades."
+    },
+    {
+      "idx": 17,
+      "programa": "PNAE",
+      "orgao": "FNDE",
+      "temas": [
+        "Transparencia & Controle Social",
+        "Financiamento & Gestao Orcamentaria"
+      ],
+      "problema": "Falta de transparência no controle social"
+    },
+    {
+      "idx": 18,
+      "programa": "PNAE",
+      "orgao": "Semag/TCU",
+      "temas": [
+        "Financiamento & Gestao Orcamentaria"
+      ],
+      "problema": "Dilemas orçamentários relacionados ao financiamento do PNAE"
+    },
+    {
+      "idx": 19,
+      "programa": "PNAE",
+      "orgao": null,
+      "temas": [
+        "Cobertura, Focalizacao & Equidade"
+      ],
+      "problema": "Ausência de uma modelagem equitativa para o PNAE"
+    },
+    {
+      "idx": 20,
+      "programa": "PNAE",
+      "orgao": null,
+      "temas": [
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "Ausência de efetividade na redução das desigualdades"
+    },
+    {
+      "idx": 21,
+      "programa": "PNAE",
+      "orgao": "FNDE",
+      "temas": [
+        "Monitoramento, Avaliacao & Impacto",
+        "Elegibilidade & Conceitos"
+      ],
+      "problema": "Necessidade de alinhamento conceitual entre órgãos"
+    },
+    {
+      "idx": 22,
+      "programa": "PNAE",
+      "orgao": "CGU",
+      "temas": [
+        "Transparencia & Controle Social",
+        "Governanca & Controle Interno"
+      ],
+      "problema": "Ausência de controle adequado e documentação"
+    },
+    {
+      "idx": 23,
+      "programa": "PNAE",
+      "orgao": null,
+      "temas": [
+        "Elegibilidade & Conceitos"
+      ],
+      "problema": "Ausência de cumprimento da regra de compra mínima"
+    },
+    {
+      "idx": 24,
+      "programa": "PNAE",
+      "orgao": null,
+      "temas": [
+        "Elegibilidade & Conceitos",
+        "Governanca & Controle Interno"
+      ],
+      "problema": "ausência de articulação institucional eficiente entre órgãos municipais e entidades representativas"
+    },
+    {
+      "idx": 25,
+      "programa": "PNAE",
+      "orgao": null,
+      "temas": [
+        "Transparencia & Controle Social",
+        "Elegibilidade & Conceitos"
+      ],
+      "problema": "Ausência de organização formal para participação na execução do PNAE"
+    },
+    {
+      "idx": 26,
+      "programa": "PNAE",
+      "orgao": null,
+      "temas": [
+        "Elegibilidade & Conceitos",
+        "Transparencia & Controle Social"
+      ],
+      "problema": "dificuldades na inclusão da agricultura familiar no PNAE"
+    },
+    {
+      "idx": 27,
+      "programa": "PNAE",
+      "orgao": null,
+      "temas": [
+        "Elegibilidade & Conceitos",
+        "Operacionalizacao & Atendimento"
+      ],
+      "problema": "falha na implementação da política pública"
+    },
+    {
+      "idx": 28,
+      "programa": "PNAE",
+      "orgao": null,
+      "temas": [
+        "Financiamento & Gestao Orcamentaria",
+        "Elegibilidade & Conceitos"
+      ],
+      "problema": "ausência de sensibilidade do PNAE aos critérios locais e socioeconômicos"
+    },
+    {
+      "idx": 29,
+      "programa": "PREVIDURB",
+      "orgao": "CMAP",
+      "temas": [
+        "Governanca & Controle Interno"
+      ],
+      "problema": "Falha na gestão e acompanhamento dos benefícios por incapacidade"
+    },
+    {
+      "idx": 30,
+      "programa": "PREVIDURB",
+      "orgao": "Dataprev",
+      "temas": [
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "Ausência de dados completos para cálculo dos indicadores propostos"
+    },
+    {
+      "idx": 31,
+      "programa": "PREVIDURB",
+      "orgao": null,
+      "temas": [
+        "Cobertura, Focalizacao & Equidade"
+      ],
+      "problema": "Ausência de representatividade na população de aposentados"
+    },
+    {
+      "idx": 32,
+      "programa": "PREVIDURB",
+      "orgao": "Sec. Previdencia/ME",
+      "temas": [
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "Ausência ou inconsistência de registros de remunerações de décimo-terceiro salário"
+    },
+    {
+      "idx": 33,
+      "programa": "PREVIDURB",
+      "orgao": null,
+      "temas": [
+        "Governanca & Controle Interno"
+      ],
+      "problema": "Ausência de controle interno adequado"
+    },
+    {
+      "idx": 34,
+      "programa": "PREVIDURB",
+      "orgao": "Sec. Previdencia/ME",
+      "temas": [
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "Ausência de progressividade nos benefícios do RPPS para servidores da União"
+    },
+    {
+      "idx": 35,
+      "programa": "PREVIDURB",
+      "orgao": null,
+      "temas": [
+        "Governanca & Controle Interno",
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "Ausência de controle interno adequado"
+    },
+    {
+      "idx": 36,
+      "programa": "PREVIDURB",
+      "orgao": "Previdurb",
+      "temas": [
+        "Governanca & Controle Interno",
+        "Financiamento & Gestao Orcamentaria"
+      ],
+      "problema": "Ausência de controle adequado na gestão financeira"
+    },
+    {
+      "idx": 37,
+      "programa": "PREVIDURB",
+      "orgao": null,
+      "temas": [
+        "Governanca & Controle Interno"
+      ],
+      "problema": "Ausência de controle interno adequado"
+    },
+    {
+      "idx": 38,
+      "programa": "PREVIDURB",
+      "orgao": null,
+      "temas": [
+        "Financiamento & Gestao Orcamentaria",
+        "Governanca & Controle Interno"
+      ],
+      "problema": "Ineficiência na gestão dos recursos"
+    },
+    {
+      "idx": 39,
+      "programa": "PREVIDURB",
+      "orgao": null,
+      "temas": [
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "inconsistência nas alíquotas de contribuição"
+    },
+    {
+      "idx": 40,
+      "programa": "SISCEAB",
+      "orgao": null,
+      "temas": [
+        "Seguranca Cibernetica & Riscos",
+        "Governanca & Controle Interno"
+      ],
+      "problema": "potencial necessidade de melhorias na gestão do SISCEAB"
+    },
+    {
+      "idx": 41,
+      "programa": "SISCEAB",
+      "orgao": null,
+      "temas": [
+        "Monitoramento, Avaliacao & Impacto",
+        "Seguranca Cibernetica & Riscos"
+      ],
+      "problema": "Ausência de monitoramento adequado na Amazônia Legal"
+    },
+    {
+      "idx": 42,
+      "programa": "SISCEAB",
+      "orgao": "Comando da Aeronautica",
+      "temas": [
+        "Governanca & Controle Interno",
+        "Financiamento & Gestao Orcamentaria"
+      ],
+      "problema": "Ausência de modelo de governança eficiente para a NAV Brasil"
+    },
+    {
+      "idx": 43,
+      "programa": "SISCEAB",
+      "orgao": null,
+      "temas": [
+        "Seguranca Cibernetica & Riscos",
+        "Governanca & Controle Interno"
+      ],
+      "problema": "riscos de insegurança, ineficiências e irregularidades no espaço aéreo sob jurisdição do Brasil"
+    },
+    {
+      "idx": 44,
+      "programa": "SISCEAB",
+      "orgao": null,
+      "temas": [
+        "Seguranca Cibernetica & Riscos"
+      ],
+      "problema": "irregularidades na operação do SISCEAB"
+    },
+    {
+      "idx": 45,
+      "programa": "SISCEAB",
+      "orgao": "Comando da Aeronautica",
+      "temas": [
+        "Seguranca Cibernetica & Riscos",
+        "Governanca & Controle Interno"
+      ],
+      "problema": "Vinculação militar no controle do tráfego aéreo"
+    },
+    {
+      "idx": 46,
+      "programa": "SISCEAB",
+      "orgao": null,
+      "temas": [
+        "Monitoramento, Avaliacao & Impacto",
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "Ausência de estrutura lógica para monitoramento e avaliação"
+    },
+    {
+      "idx": 47,
+      "programa": "SISCEAB",
+      "orgao": null,
+      "temas": [
+        "Integracao & Qualidade de Dados",
+        "Governanca & Controle Interno"
+      ],
+      "problema": "falha na governança"
+    },
+    {
+      "idx": 48,
+      "programa": "SISCEAB",
+      "orgao": "SISCEAB(gestor)",
+      "temas": [
+        "Seguranca Cibernetica & Riscos"
+      ],
+      "problema": "Risco de ataques cibernéticos"
+    },
+    {
+      "idx": 49,
+      "programa": "SISCEAB",
+      "orgao": null,
+      "temas": [
+        "Seguranca Cibernetica & Riscos"
+      ],
+      "problema": "Risco de ataques cibernéticos"
+    },
+    {
+      "idx": 50,
+      "programa": "Abono Salarial",
+      "orgao": "Sec. Trabalho/ME",
+      "temas": [
+        "Elegibilidade & Conceitos"
+      ],
+      "problema": "Definição inadequada dos objetivos do programa"
+    },
+    {
+      "idx": 51,
+      "programa": "APS",
+      "orgao": "Min. Saude",
+      "temas": [
+        "Monitoramento, Avaliacao & Impacto",
+        "Cobertura, Focalizacao & Equidade"
+      ],
+      "problema": "impacto operacional na implementação do Previne Brasil"
+    },
+    {
+      "idx": 52,
+      "programa": "BPC",
+      "orgao": "INSS",
+      "temas": [
+        "Operacionalizacao & Atendimento",
+        "Governanca & Controle Interno"
+      ],
+      "problema": "Dificuldade no atendimento tempestivo dos requerentes do BPC"
+    },
+    {
+      "idx": 53,
+      "programa": "BPC",
+      "orgao": "INSS",
+      "temas": [
+        "Operacionalizacao & Atendimento"
+      ],
+      "problema": "Dificuldades na operacionalização do BPC"
+    },
+    {
+      "idx": 54,
+      "programa": "Bolsa Familia",
+      "orgao": "MC + MEC + MS",
+      "temas": [
+        "Governanca & Controle Interno",
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "Ausência de governança adequada na gestão do Programa Bolsa Família"
+    },
+    {
+      "idx": 55,
+      "programa": "Bolsa Familia",
+      "orgao": "Min. Cidadania",
+      "temas": [
+        "Elegibilidade & Conceitos",
+        "Monitoramento, Avaliacao & Impacto"
+      ],
+      "problema": "Ausência de reajustes nos valores dos benefícios do programa Bolsa Família"
+    },
+    {
+      "idx": 56,
+      "programa": "Bolsa Familia",
+      "orgao": "MC + MEC + MS",
+      "temas": [
+        "Condicionalidades & Acompanhamento",
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "Ausência de processo contínuo de aprimoramento das políticas públicas"
+    },
+    {
+      "idx": 57,
+      "programa": "Bolsa Familia",
+      "orgao": "MC + MEC + MS",
+      "temas": [
+        "Condicionalidades & Acompanhamento",
+        "Governanca & Controle Interno"
+      ],
+      "problema": "Necessidade de aprimoramento no acompanhamento das condicionalidades"
+    },
+    {
+      "idx": 58,
+      "programa": "Bolsa Familia",
+      "orgao": null,
+      "temas": [
+        "Condicionalidades & Acompanhamento",
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "Falta de mecanismos eficazes para identificar e obter informações sobre os motivos do descumprimento das condicionalidades"
+    },
+    {
+      "idx": 59,
+      "programa": "PNAE",
+      "orgao": "MEC",
+      "temas": [
+        "Monitoramento, Avaliacao & Impacto",
+        "Governanca & Controle Interno"
+      ],
+      "problema": "falha no sistema de monitoramento e avaliação do PNAE"
+    },
+    {
+      "idx": 60,
+      "programa": "PREVIDURB",
+      "orgao": "INSS",
+      "temas": [
+        "Operacionalizacao & Atendimento",
+        "Monitoramento, Avaliacao & Impacto"
+      ],
+      "problema": "Possível aprimoramento no planejamento das perícias de revisão"
+    },
+    {
+      "idx": 61,
+      "programa": "APS",
+      "orgao": null,
+      "temas": [
+        "Financiamento & Gestao Orcamentaria",
+        "Governanca & Controle Interno"
+      ],
+      "problema": "Desafios na gestão financeira da atenção primária à saúde"
+    },
+    {
+      "idx": 62,
+      "programa": "APS",
+      "orgao": null,
+      "temas": [
+        "Financiamento & Gestao Orcamentaria",
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "Ausência de expansão da participação federal no financiamento da APS"
+    },
+    {
+      "idx": 63,
+      "programa": "APS",
+      "orgao": null,
+      "temas": [
+        "Cobertura, Focalizacao & Equidade"
+      ],
+      "problema": "falha na distribuição geográfica dos profissionais de saúde"
+    },
+    {
+      "idx": 64,
+      "programa": "APS",
+      "orgao": "Min. Saude",
+      "temas": [
+        "Outros"
+      ],
+      "problema": "Diferenças regionais no tempo de permanência dos profissionais"
+    },
+    {
+      "idx": 65,
+      "programa": "APS",
+      "orgao": "Min. Saude",
+      "temas": [
+        "Monitoramento, Avaliacao & Impacto"
+      ],
+      "problema": "falha na valorização salarial dos enfermeiros"
+    },
+    {
+      "idx": 66,
+      "programa": "APS",
+      "orgao": null,
+      "temas": [
+        "Cobertura, Focalizacao & Equidade"
+      ],
+      "problema": "Ineficiência na cobertura populacional de equipes homologadas"
+    },
+    {
+      "idx": 67,
+      "programa": "APS",
+      "orgao": "Min. Saude",
+      "temas": [
+        "Financiamento & Gestao Orcamentaria"
+      ],
+      "problema": "Perda de recursos financeiros para os municípios"
+    },
+    {
+      "idx": 68,
+      "programa": "Abono Salarial",
+      "orgao": null,
+      "temas": [
+        "Operacionalizacao & Atendimento"
+      ],
+      "problema": "Possível manutenção indevida do benefício de saque anual"
+    },
+    {
+      "idx": 69,
+      "programa": "Abono Salarial",
+      "orgao": "UEMS",
+      "temas": [
+        "Elegibilidade & Conceitos"
+      ],
+      "problema": "Ausência de programas 'in-work benefits' no Brasil"
+    },
+    {
+      "idx": 70,
+      "programa": "Abono Salarial",
+      "orgao": null,
+      "temas": [
+        "Elegibilidade & Conceitos"
+      ],
+      "problema": "Ausência de critérios específicos para elegibilidade"
+    },
+    {
+      "idx": 71,
+      "programa": "Abono Salarial",
+      "orgao": null,
+      "temas": [
+        "Integracao & Qualidade de Dados"
+      ],
+      "problema": "Ausência de alinhamento tributário entre os programas"
+    },
+    {
+      "idx": 72,
+      "programa": "Abono Salarial",
+      "orgao": null,
+      "temas": [
+        "Financiamento & Gestao Orcamentaria"
+      ],
+      "problema": "baixa capacidade de poupança e formação de patrimônio dos trabalhadores de menor renda"
+    },
+    {
+      "idx": 73,
+      "programa": "Abono Salarial",
+      "orgao": null,
+      "temas": [
+        "Financiamento & Gestao Orcamentaria"
+      ],
+      "problema": "baixa capacidade de poupança e formação de patrimônio dos trabalhadores de menor renda"
+    },
+    {
+      "idx": 74,
+      "programa": "Abono Salarial",
+      "orgao": null,
+      "temas": [
+        "Monitoramento, Avaliacao & Impacto"
+      ],
+      "problema": "Ausência de evidências específicas sobre os efeitos do Abono Salarial no Brasil"
+    },
+    {
+      "idx": 75,
+      "programa": "Abono Salarial",
+      "orgao": null,
+      "temas": [
+        "Monitoramento, Avaliacao & Impacto",
+        "Elegibilidade & Conceitos"
+      ],
+      "problema": "Ausência de controle eficaz na identificação do impacto do Abono Salarial"
+    },
+    {
+      "idx": 76,
+      "programa": "Abono Salarial",
+      "orgao": null,
+      "temas": [
+        "Monitoramento, Avaliacao & Impacto",
+        "Cobertura, Focalizacao & Equidade"
+      ],
+      "problema": "Ausência de impacto significativo do Abono Salarial na empregabilidade de subgrupos específicos"
+    },
+    {
+      "idx": 77,
+      "programa": "Abono Salarial",
+      "orgao": "Sec. Fazenda/ME",
+      "temas": [
+        "Governanca & Controle Interno"
+      ],
+      "problema": "Ausência de mecanismos de controle interno"
+    }
+  ]
+}

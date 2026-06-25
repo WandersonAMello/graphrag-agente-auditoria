@@ -1,0 +1,704 @@
+[
+  {
+    "problema": "Ausência de atualização em tempo real do CadÚnico",
+    "achado": "A disponibilização de informações do Cadastro Único ao INSS ocorria exclusivamente por intermédio de carga mensal de dados no âmbro da Autarquia, havendo, portanto, longos períodos em que as informações utilizadas pelo INSS não recebiam nenhum tipo de atualização.",
+    "recomendacao": "Implementar atualizações em tempo real do Cadastro Único",
+    "orgao": "INSS",
+    "evidencia": "\"Verificou-se que, até o final do exercício de 2020, a disponibilização de informações do Cadastro Único ao INSS ocorria exclusivamente por intermédio de carga mensal de dados no âmbito da Autarquia, havendo, portanto, longos períodos em que as informações utilizadas pelo INSS não recebiam nenhum tipo de atualização.\"",
+    "pagina": 13,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-bpc.md"
+  },
+  {
+    "problema": "falha na governança",
+    "achado": "existem riscos relacionados à não definição das repercussões decorrentes da situação de óbito registrada no CPF.",
+    "recomendacao": "estabelecer o tratamento a ser dado a todas as possíveis situações do CPF que diferem da situação 'Regular'.",
+    "orgao": "SNAS",
+    "evidencia": "\"Assim, percebe-se que os controles instituídos no âmbito do INSS têm sido capazes de reduzir achados relacionados ao óbito nas bases de dados oficiais, entretanto, existem riscos relacionados à não definição das repercussões decorrentes da situação de óbito registrada no CPF. Conforme já destacado, há recomendação, expedida pela CGU, para que a SNAS estabeleça, para o BPC, o tratamento a ser dado a todas as possíveis situações do CPF que diferem da situação 'Regular'.\"",
+    "pagina": 18,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-bpc.md"
+  },
+  {
+    "problema": "Diferença nos conceitos de família entre BPC e CadÚnico",
+    "achado": "O Conceito utilizado para definição do grupo familiar dos beneficiários do BPC diverge do conceito atualmente utilizado no âmbito do Cadastro Único.",
+    "recomendacao": "Adequar a legislação em vigor com vistas a uniformizar o conceito de grupo familiar e cálculo da renda per capita do BPC observando os conceitos utilizados pelo Cadastro Único",
+    "orgao": "Ministério da Cidadania",
+    "evidencia": "\"Registre-se que o Decreto nº 6.135/2007 prevê, ainda, a obrigatoriedade da utilização do CadÚnico para seleção de beneficiários e integração de programas sociais do Governo Federal voltados às famílias brasileiras de baixa renda, exceção feita aos programas administrados pelo Instituto Nacional do Seguro Social (Art. 2º, caput e § 1º).\"",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-bpc.md"
+  },
+  {
+    "problema": "Definição restritiva do conceito de família no BPC",
+    "achado": "A Lei nº 12.435/2011 estabelece um conceito restritivo para definição da família, excluindo arranjos alternativos existentes.",
+    "recomendacao": "Revisar e expandir o conceito de família adotado pelo BPC para incluir mais arranjos familiares.",
+    "orgao": "não identificado",
+    "evidencia": "\"Constata-se, assim, que a referida alteração mitiga alguns dos problemas inerentes à adoção do conceito de família previdenciário. De todo modo, o conceito ainda é restritivo e não contempla arranjos alternativos existentes.\"",
+    "pagina": 42,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-bpc.md"
+  },
+  {
+    "problema": "Distorções na concessão do BPC",
+    "achado": "o conceito de família previdenciário, estabelecido de forma a regular as relações de dependência junto ao INSS, não aparenta estar adequado ao BPC e às suas características enquanto benefício assistencial.",
+    "recomendacao": "adotar um conceito de família mais amplo para a concessão do BPC",
+    "orgao": "INSS",
+    "evidencia": "Entende-se, portanto, que o conceito de família previdenciário, estabelecido de forma a regular as relações de dependência junto ao INSS, não aparenta estar adequado ao BPC e às suas características enquanto benefício assistencial.",
+    "pagina": 42,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-bpc.md"
+  },
+  {
+    "problema": "Procedimentos complexos na concessão do BPC",
+    "achado": "Trata-se de procedimento não trivial e que acrescenta etapas ao fluxo de concessão do benefício, elevando o risco de erros e intempestividade no reconhecimento do direito.",
+    "recomendacao": "Simplificar os procedimentos para a concessão do BPC",
+    "orgao": "INSS",
+    "evidencia": "\"Trata-se de procedimento não trivial e que acrescenta etapas ao fluxo de concessão do benefício, elevando o risco de erros e intempestividade no reconhecimento do direito.\", Art. 13. As informações para o cálculo da renda familiar mensal per capita serão declaradas no momento da inscrição da família do requerente no CadÚnico, ficando o declarante sujeito às penas previstas em lei no caso de omissão de informação ou de declaração falsa.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-bpc.md"
+  },
+  {
+    "problema": "Possível subcobertura no âmbito do BPC",
+    "achado": "Há indicativo da existência de subcobertura estimada em 15% de acordo com os testes efetuados pela CGU, independentemente do conceito de família adotado.",
+    "recomendacao": "Realizar ações para identificar e incluir beneficiários não cobertos pelo BPC.",
+    "orgao": "CGU",
+    "evidencia": "Há indicativo da existência de subcobertura estimada em 15% de acordo com os testes efetuados pela CGU, independentemente do conceito de família adotado.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-bpc.md"
+  },
+  {
+    "problema": "Ausência de registro individualizado das pessoas atendidas",
+    "achado": "A inexistência de um registro individualizado das pessoas atendidas é um grande obstáculo.",
+    "recomendacao": "Implementar sistema de registro individualizado para melhor caracterização do acesso e utilização dos serviços socioassistenciais.",
+    "orgao": "não identificado",
+    "evidencia": "A inexistência de um registro individualizado das pessoas atendidas é um grande obstáculo. Os totais de atendimento são contabilizados pelas unidades e informados de forma agregada; um processo bastante suscetível a erros ou imprecisão no registro.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-bpc.md"
+  },
+  {
+    "problema": "Diferenciação insuficiente dos dados",
+    "achado": "Os campos do RMA oferecem alguns obstáculos à quantificação da utilizização dos serviços da Proteção Social Básica por pessoas com deficiência do BPC. Em uns, são tratados em bloco com os idosos BPC; em outros, não são diferenciados das pessoas com deficiência que não recebem BPC.",
+    "recomendacao": "Implementar um sistema de registro mais detalhado",
+    "orgao": "Ministério da Cidadania",
+    "evidencia": "Os campos do RMA oferecem alguns obstáculos à quantificação da utilizização dos serviços da Proteção Social Básica por pessoas com deficiência do BPC. Em uns, são tratados em bloco com os idosos BPC; em outros, não são diferenciados das pessoas com deficiência que não recebem BPC.",
+    "pagina": 68,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-bpc.md"
+  },
+  {
+    "problema": "Subestimativa na quantidade de pessoas com deficiência BPC atendidas",
+    "achado": "aproximadamente 20% dos Centro Dia ou não declararam a quantidade de pessoas com deficiência BPC, ou declararam uma quantidade superior àquela de pessoas com deficiência atendidas.",
+    "recomendacao": "corrigir a subestimação nos dados",
+    "orgao": "não identificado",
+    "evidencia": "Destaca-se, em relação ao quesito \"quantidade de pessoas com deficiência beneficiárias do BPC\", que aproximadamente 20% dos Centro Dia ou não declararam a quantidade de pessoas com deficiência BPC, ou declararam uma quantidade superior àquela de pessoas com deficiência atendidas. Desta forma, a quantidade de pessoas com deficiência BPC atendidas apresentada na Tabela 23 está subestimada.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-bpc.md"
+  },
+  {
+    "problema": "Ausência de registro adequado dos serviços socioassistenciais",
+    "achado": "Os dados sobre os serviços e os usuários não são coletados de forma adequada. Os dados sobre os serviços são excessivamente genéricos, e os dos usuários raramente existem para pessoas com deficiência do BPC, estando misturados com os idosos do BPC, ou com outros usuários não recebedores de BPC.",
+    "recomendacao": "Implementar um sistema de registro mais detalhado e individualizado dos serviços socioassistenciais.",
+    "orgao": "não identificado",
+    "evidencia": "\"Os dados sobre os serviços e os usuários não são coletados de forma adequada. Os dados sobre os serviços são excessivamente genéricos, e os dos usuários raramente existem para pessoas com deficiência do BPC, estando misturados com os idosos do BPC, ou com outros usuários não recebedores de BPC.\"",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-bpc.md"
+  },
+  {
+    "problema": "Ausência de controle interno efetivo",
+    "achado": "A ingerência do Ministério da Saúde sobre os recursos da MAC é limitada e não há evidências de publicações anuais com montantes transferidos para cada ente.",
+    "recomendacao": "Implementar um sistema de monitoramento e publicação anual dos montantes a serem transferidos.",
+    "orgao": "Ministério da Saúde",
+    "evidencia": "\"Além disso, não foram identificadas as publicações anuais com os montantes a serem transferidos para cada ente. Tal publicação é inviável sob o modelo atual de financiamento da MAC sobretudo porque há às incertezas em relação às variações dos Limites Financeiros dentro do exercício e porque não há definição prévia acerca da alocação dos recursos 'extra-limite'.\"",
+    "pagina": 38,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-mac.md"
+  },
+  {
+    "problema": "falha no controle de acesso",
+    "achado": "os processos de cadastramento no Sistema CadÚnico de Usuário Máster e de Usuário Comum não asseguram que apenas pessoas autorizadas tenham acesso a esses perfis.",
+    "recomendacao": "implementar medidas para garantir que somente pessoas autorizadas tenham acesso aos perfis de usuário Máster e Comum.",
+    "orgao": "não identificado",
+    "evidencia": "Os resultados do trabalho realizado, detalhados no Relatório de Auditoria nº 826376, da Controladoria Geral da União, revelaram que os processos de cadastramento no Sistema CadÚnico de Usuário Máster, responsável pelo cadastramento dos demais usuários, e de Usuário Comum não asseguram que apenas pessoas autorizadas e que guardem relação com o exercício do cargo, função, emprego ou atividade públicos tenham acesso a esses perfis.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-pbf.md"
+  },
+  {
+    "problema": "falha na governança",
+    "achado": "O processo de avaliação das informações sobre o descumprimento das condicionalidades não está formalmente institucionalizado, fragilizando o aprimoramento das políticas públicas.",
+    "recomendacao": "implementar normas para formalizar o processo de avaliação das informações sobre o descumprimento das condicionalidades.",
+    "orgao": "não identificado",
+    "evidencia": "\"O Programa Bolsa Família (PBF), destinado às ações de transferência de renda com condicionalidades, foi criado pela MPV nº 132, de 20/10/2003, convertida na Lei nº 10.836, de 09/01/2004, e regulamentado pelo Decreto nº 5.209, de 17/09/2004 (BRASIL, 2003, 2004a, 2004c)\"",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-pbf.md"
+  },
+  {
+    "problema": "Falha na governança",
+    "achado": "A falta da instituição e, por conseguinte, atuação do Conselho faz com que todas as decisões sejam tomadas por instâncias hierarquicamente inferiores que não possuem efetiva capacidade de implementar alterações necessárias nas políticas públicas.",
+    "recomendacao": "Estabelecer as competências e o funcionamento do CGIPBF",
+    "orgao": "MC (antigo MDS)",
+    "evidencia": "A falta da instituição e, por conseguinte, atuação do Conselho faz com que todas as decisões sejam tomadas por instâncias hierarquicamente inferiores que não possuem efetiva capacidade de implementar alterações necessárias nas políticas públicas.",
+    "pagina": 68,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-pbf.md"
+  },
+  {
+    "problema": "ausência de análise e julgamento dos recursos apresentados pelas famílias",
+    "achado": "Mais de 7 mil recursos cadastrados não foram julgados em 2019 (cerca de 2% do total).",
+    "recomendacao": "desenvolver uma forma mais direta de alerta aos gestores sobre o fim do prazo e a necessidade de análise dos recursos.",
+    "orgao": "Senarc/MC",
+    "evidencia": "Buscando conscientizar os gestores da importância de que todos os recursos sejam analisados e julgados, a Senarc/MC informou que orienta as gestões municipais em capacitações, publicações e informes com lembretes dos prazos de registro e análise de recurso no Sistema. No entanto, entende-se que além dessa conscientização, o desenvolvimento de uma forma mais direta de alerta aos gestores sobre o fim do prazo e a necessidade de análise dos recursos poderia evitar que famílias permaneçam ou se aprofundem na situação de risco social em que se encontram por não receberem o benefício, conforme a repercussão recebida.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-pbf.md"
+  },
+  {
+    "problema": "Ausência de fluxos formalizados para a participação da alta administração na tomada de decisões sobre condicionalidades.",
+    "achado": "A ausência de fluxos formalizados, que prevejam a participação das alta administração das unidades envolvidas no acompanhamento de condicionalidades, contribui para fragilizar as medidas adotas para enfrentar as situações de vulnerabilidades das famílias mais afetadas.",
+    "recomendacao": "Implementar fluxos formalizados que incluam a participação regular da alta administração na tomada de decisões sobre condicionalidades.",
+    "orgao": "MC, MEC e MS",
+    "evidencia": "\"A ausência de fluxos formalizados, que prevejam a participação das alta administração das unidades envolvidas no acompanhamento de condicionalidades, contribui para fragilizar as medidas adotas para enfrentar as situações de vulnerabilidades das famílias mais afetadas.\"",
+    "pagina": 82,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-pbf.md"
+  },
+  {
+    "problema": "Falta de transparência no controle social",
+    "achado": "Informações do PNAE relativas às escolas federais não são adequadamente divulgadas, e há falhas nos mecanismos voltados às prestações de contas pelas escolas federais. Além disso, há falta de transparência acerca dos recursos do PNAE executados pelas escolas federais e de participação social na execução dos recursos.",
+    "recomendacao": "Implementar mecanismos mais transparentes para a prestação de contas das escolas federais e aumentar a participação social na execução dos recursos do PNAE.",
+    "orgao": "FNDE",
+    "evidencia": "![](_page_9_Picture_0.jpeg)",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-pnae.md"
+  },
+  {
+    "problema": "Dilemas orçamentários relacionados ao financiamento do PNAE",
+    "achado": "A expansão potencial de uma despesa obrigatória como o Programa Nacional de Alimentação Escolar (PNAE) afeta a margem fiscal disponível para as despesas discricionárias, impactando negativamente na alocação orçamentária da educação.",
+    "recomendacao": "Reavaliar a classificação orçamentária do PNAE e buscar alternativas de financiamento.",
+    "orgao": "Secretaria de Macroavaliação Governamental (Semag)",
+    "evidencia": "No orçamento público, consideram-se discricionárias as despesas que são de livre alocação pelas autoridades governamentais. Para os propósitos desta avaliação, é conveniente examinar o comportamento das despesas discricionárias tanto para o governo federal quanto para o MEC.",
+    "pagina": 62,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-pnae.md"
+  },
+  {
+    "problema": "Ausência de uma modelagem equitativa para o PNAE",
+    "achado": "Como essas abordagens podem colaborar para a modelagem da equidade a ser desenvolvida para avaliar o desenho do PNAE? Destaca-se que, para cada abordagem, o PNAE procuraria atingir prioritariamente um propósito específico. Três opções podem ser consideradas: padrões mínimos, igualdade de oportunidades e redistribuição.",
+    "recomendacao": "Desenvolver uma modelagem equitativa para o PNAE",
+    "orgao": "não identificado",
+    "evidencia": "Como essas abordagens podem colaborar para a modelagem da equidade a ser desenvolvida para avaliar o desenho do PNAE? Destaca-se que, para cada abordagem, o PNAE procuraria atingir prioritariamente um propósito específico. Três opções podem ser consideradas: padrões mínimos, igualdade de oportunidades e redistribuição.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-pnae.md"
+  },
+  {
+    "problema": "Ausência de efetividade na redução das desigualdades",
+    "achado": "Os dados indicam que o PNAE poderia ser considerado levemente regressivo, pois favorece ligeiramente os municípios mais desenvolvidos nas dimensões socioeconômica e educacional.",
+    "recomendacao": "Revisar o modelo de financiamento do PNAE para fortalecer seu componente redistributivo.",
+    "orgao": "não identificado",
+    "evidencia": "\"De todo modo, os dados disponíveis indicam que a política de alimentação escolar poderia ser considerada levemente regressiva, pois favorece ligeiramente os municípios mais desenvolvidos nas dimensões socioeconômica e educacional.\"",
+    "pagina": 76,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-pnae.md"
+  },
+  {
+    "problema": "Necessidade de alinhamento conceitual entre órgãos",
+    "achado": "Análises das deficiências nos monitoramentos produzidas pelo próprio FNDE e por consultor da OEI indicam a necessidade de alinhamento de conceitos relacionados às atividades de controle, tais como prestação de contas, fiscalização, monitoramento, avaliação e acompanhamento.",
+    "recomendacao": "Realizar alinhamento de conceitos entre órgãos responsáveis pelo PNAE.",
+    "orgao": "FNDE",
+    "evidencia": "A partir da leitura desses documentos, é possível inferir a necessidade de alinhamento de conceitos relacionados às atividades de controle, tais como prestação de contas, fiscalização, monitoramento, avaliação e acompanhamento, assim como de homogeneização e coordenação dos diversos monitoramentos que o órgão realiza.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-pnae.md"
+  },
+  {
+    "problema": "Ausência de controle adequado e documentação",
+    "achado": "Foram aprovadas contas de gestores cujos questionários apontavam irregularidades na execução do programa, como: não apresentação de documentação e informações ao CAE referentes à execução do PNAE; controle de estoque inadequado; cardápio parcialmente cumprido; ausência de nutricionista responsável e quadro técnico; não aquisição de gêneros alimentícios da agricultura familiar; e fornecimento de alimentação nas escolas em período inferior ao determinado.",
+    "recomendacao": "Implementar controle interno mais rigoroso e documentação adequada para todas as etapas do programa PNAE.",
+    "orgao": "CGU",
+    "evidencia": "Constatou-se que foram aprovadas contas de gestores cujos questionários apontavam irregularidades na execução do programa, como: não apresentação de documentação e informações ao CAE referentes à execução do PNAE; controle de estoque inadequado; cardápio parcialmente cumprido; ausência de nutricionista responsável e quadro técnico; não aquisição de gêneros alimentícios da agricultura familiar; e fornecimento de alimentação nas escolas em período inferior ao determinado (Tabela 8.2).",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-pnae.md"
+  },
+  {
+    "problema": "Ausência de cumprimento da regra de compra mínima",
+    "achado": "Os autores identificaram que o percentual alcançado naquele ano foi de 4,9%, bem abaixo do determinado.",
+    "recomendacao": "Implementar medidas para garantir a adesão à regra de compra mínima da agricultura familiar.",
+    "orgao": "não identificado",
+    "evidencia": "\"Os autores identificaram que o percentual alcançado naquele ano foi de 4,9%, bem abaixo do determinado.\"",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-pnae.md"
+  },
+  {
+    "problema": "ausência de articulação institucional eficiente entre órgãos municipais e entidades representativas",
+    "achado": "A implantação da política de compra pública da produção agrícola familiar não apenas se beneficiou desse contexto organizativo prévio como contribuiu para consolidá-lo e aperfeiçoá-lo.",
+    "recomendacao": "estabelecer uma articulação mais eficiente entre o poder público municipal, entidades representativas da agricultura familiar e órgãos vinculados às políticas de desenvolvimento rural ou de alimentação escolar.",
+    "orgao": "não identificado",
+    "evidencia": "A implantação da política de compra pública da produção agrícola familiar não apenas se beneficiou desse contexto organizativo prévio como contribuiu para consolidá-lo e aperfeiçoá-lo.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-pnae.md"
+  },
+  {
+    "problema": "Ausência de organização formal para participação na execução do PNAE",
+    "achado": "Em Ourém, apesar de existirem três associações ativas – somando cerca de 190 famílias – e de, por meio delas, terem sido implantadas políticas importantes – como de habitação rural –, não se observou o estabelecimento de organizações produtivas formais que pudessem respaldar o ingresso dos produtores familiares no PNAE como coletivo juridicamente constituído.",
+    "recomendacao": "Estabelecer organizações produtivas formais para participação na execução do PNAE",
+    "orgao": "não identificado",
+    "evidencia": "Em Ourém, apesar de existirem três associações ativas – somando cerca de 190 famílias – e de, por meio delas, terem sido implantadas políticas importantes – como de habitação rural –, não se observou o estabelecimento de organizações produtivas formais que pudessem respaldar o ingresso dos produtores familiares no PNAE como coletivo juridicamente constituído.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-pnae.md"
+  },
+  {
+    "problema": "dificuldades na inclusão da agricultura familiar no PNAE",
+    "achado": "Santa Izabel do Pará e Brasilândia de Minas apresentam problemas relacionados à estruturação dos agricultores, à interação entre poder público e sociedade civil, e a questões institucionais, normativas e procedimentais que impedem um avanço na aquisição de alimentos dos produtores familiares locais.",
+    "recomendacao": "implementar arranjos institucionais mais eficientes para facilitar a participação dos agricultores familiares no PNAE",
+    "orgao": "não identificado",
+    "evidencia": "Uma série de problemas ou dificuldades para a participação dos agricultores familiares no fornecimento de alimentos às escolas ocorrem nos dois municípios analisados que apresentam baixa inclusão deste segmento no PNAE. Tanto Santa Izabel do Pará quanto Brasilândia de Minas apresentam problemas relacionados à estruturação dos agricultores, à interação entre poder público e sociedade civil, e a questões institucionais, normativas e procedimentais que impedem um avanço na aquisição de alimentos dos produtores familiares locais.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-pnae.md"
+  },
+  {
+    "problema": "falha na implementação da política pública",
+    "achado": "os municípios de Brasilândia de Minas e Santa Izabel do Pará registraram desempenho relativamente baixo na aquisição de alimentos da agricultura familiar para o PNAE, apesar de reconhecerem a importância legal.",
+    "recomendacao": "implementar estratégias locais para qualificar e ampliar a capacidade de oferta da agricultura familiar.",
+    "orgao": "não identificado",
+    "evidencia": "Mesmo os informantes de Brasilândia de Minas e de Santa Izabel do Pará, municípios que registraram desempenho relativamente baixo nesse quesito, declararam reconhecer a importância do dispositivo legal e relataram os esforços que a municipalidade envidou para cumpri-lo.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-pnae.md"
+  },
+  {
+    "problema": "ausência de sensibilidade do PNAE aos critérios locais e socioeconômicos",
+    "achado": "A consideração da capacidade fiscal dos entes na distribuição dos recursos poderia ser mais um ponto de aperfeiçoamento do programa. Além disso, os municípios nos decis iniciais da distribuição de recursos da educação representam as escolas onde estão majoritariamente os alunos mais pobres.",
+    "recomendacao": "implementar critérios locais e socioeconômicos na distribuição dos recursos do PNAE",
+    "orgao": "não identificado",
+    "evidencia": "\"A consideração da capacidade fiscal dos entes na distribuição dos recursos poderia ser mais um ponto de aperfeiçoamento do programa. Além disso, os municípios nos decis iniciais da distribuição de recursos da educação representam as escolas onde estão majoritariamente os alunos mais pobres.\"",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-pnae.md"
+  },
+  {
+    "problema": "Falha na gestão e acompanhamento dos benefícios por incapacidade",
+    "achado": "Não estão sendo plenamente observados os prazos de validade referentes a benefícios que têm prazos fixos ou cuja manutenção depende de reavaliação periódica.",
+    "recomendacao": "Estabelecer planejamento para realização de perícia revisional dos benefícios não contemplados com avaliação pericial a partir de dezembro/2017",
+    "orgao": "CMAP",
+    "evidencia": "\"Com base nos resultados das análises, bem como nas respostas a cada uma das subquestões de auditoria supracitadas, é possível afirmar que não estão sendo plenamente observados os prazos de validade referentes a benefícios que têm prazos fixos ou cuja manutenção depende de reavaliação periódica.\"",
+    "pagina": 15,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-previdurb.md"
+  },
+  {
+    "problema": "Ausência de dados completos para cálculo dos indicadores propostos",
+    "achado": "Foram identificadas algumas inconsistências na base de dados destinada às estimativas da *TIR* do RGPS. Após a comunicação dos erros à Dataprev, responsável pelos dados fornecidos, feita no dia 26 de novembro, houve o recebimento de nova base no dia 30 de dezembro de 2020.",
+    "recomendacao": "Realizar um novo tratamento e análise das bases de dados após a correção dos erros identificados.",
+    "orgao": "Empresa de Tecnologia e Informações da Previdência (Dataprev)",
+    "evidencia": "Após a comunicação dos erros à Empresa de Tecnologia e Informações da Previdência (Dataprev), responsável pelos dados fornecidos, feita no dia 26 daquele mês, houve o recebimento de nova base no dia 30 de dezembro de 2020.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-previdurb.md"
+  },
+  {
+    "problema": "Ausência de representatividade na população de aposentados",
+    "achado": "Apenas 38,2% das aposentadorias por incapacidade permanente tiveram TR calculada usando os 12 meses imediatamente anteriores ao início da aposentadoria.",
+    "recomendacao": "Utilizar o período de 36 meses para cálculo da TR",
+    "orgao": "não identificado",
+    "evidencia": "\"No caso da ATC, há um leve movimento de queda desses valores em termos reais quanto mais se aproxima do momento de início da aposentadoria. Ao contrário, no caso de aposentadorias por idade e incapacidade permanente, há maior estabilidade dessa trajetória, com leve movimento ascendente. Como esses valores compõem o denominador da TR, há uma tendência da TR considerando 12 meses ser menor do que a TR utilizando 36 meses no caso da ATC.\"",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-previdurb.md"
+  },
+  {
+    "problema": "Ausência ou inconsistência de registros de remunerações de décimo-terceiro salário",
+    "achado": "Ausência ou inconsistência de registros de remunerações de décimo-terceiro salário.",
+    "recomendacao": "Desconsiderar os registros na base e imputar as remunerações a partir do valor recebido no mês de dezembro, dividindo-as em duas partes iguais.",
+    "orgao": "Secretaria de Previdência",
+    "evidencia": "Remunerações de décimo-terceiro salário foram desconsiderados. As remunerações de décimo-terceiro salário foram imputadas a partir do valor recebido no mês de dezembro, exclusivamente para vínculo de empregados e empregados domésticos. As remunerações foram divididas em duas partes iguais: a primeira parte foi acrescentada à remuneração do mesmo vínculo no mês de agosto; e a segunda parte foi somada à remuneração do mês de novembro.",
+    "pagina": 60,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-previdurb.md"
+  },
+  {
+    "problema": "Ausência de controle interno adequado",
+    "achado": "não tendo sido possível determinar as alíquotas para o período anterior. Assim, para os anos de 1976 a 1981, as alíquotas de contribuições tiveram que ser imputadas.",
+    "recomendacao": "Implementar um sistema de controle interno mais robusto",
+    "orgao": "não identificado",
+    "evidencia": "não tendo sido possível determinar as alíquotas para o período anterior. Assim, para os anos de 1976 a 1981, as alíquotas de contribuições tiveram que ser imputadas.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-previdurb.md"
+  },
+  {
+    "problema": "Ausência de progressividade nos benefícios do RPPS para servidores da União",
+    "achado": "A análise para esse regime foi feita a partir de dados de remuneração e benefícios do SIAPE e da RAIS. A *TR* dos beneficiários do regime não só não apresenta indícios de progressividade, como a média do indicador para aqueles que se encontravam no quartil inferior da distribuição de renda é aproximadamente 10 p.p. inferior à média dos beneficiários do quartil mais rico.",
+    "recomendacao": "Realizar uma análise mais detalhada e aprimorar os métodos de cálculo dos indicadores",
+    "orgao": "Secretaria de Previdência do Ministério da Economia",
+    "evidencia": "A *TR* dos beneficiários do regime não só não apresenta indícios de progressividade, como a média do indicador para aqueles que se encontravam no quartil inferior da distribuição de renda é aproximadamente 10 p.p. inferior à média dos beneficiários do quartil mais rico.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-previdurb.md"
+  },
+  {
+    "problema": "Ausência de controle interno adequado",
+    "achado": "A falta de controle interno no processo de repositório de dados é um problema.",
+    "recomendacao": "Implementar medidas de controle interno para garantir a integridade dos dados.",
+    "orgao": "não identificado",
+    "evidencia": "Os órgãos envolvidos não foram especificados, mas o relatório destaca a necessidade de implementação de controles internos no processo de repositório de dados. Isso sugere que há uma falha na governança e controle interno.",
+    "pagina": 146,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-previdurb.md"
+  },
+  {
+    "problema": "Ausência de controle adequado na gestão financeira",
+    "achado": "A taxa de reposição líquida de pessoal foi de 49,0% após o aumento em 2019, comparada a 48,2% no ano anterior.",
+    "recomendacao": "Implementar melhorias na gestão financeira para manter a estabilidade do quadro funcional.",
+    "orgao": "Previdurb",
+    "evidencia": "a taxa de reposição líquida de pessoal foi de 49,0% após o aumento em 2019, comparada a 48,2% no ano anterior.",
+    "pagina": 154,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-previdurb.md"
+  },
+  {
+    "problema": "Ausência de controle interno adequado",
+    "achado": "ausência de logálculo do benefício a ser pago ou recebido, semelhante ao que ocorreu em 2006",
+    "recomendacao": "Implementar um sistema mais robusto de controle interno",
+    "orgao": "Não identificado",
+    "evidencia": "ausência de logálculo do benefício a ser pago ou recebido, semelhante ao que ocorreu em 2006",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-previdurb.md"
+  },
+  {
+    "problema": "Ineficiência na gestão dos recursos",
+    "achado": "alçamento da folha de pagamento para aumentar o benefício e a remuneração, com base em argumentos de melhoria do progresso social",
+    "recomendacao": "Melhorar a eficiência na alocação de recursos",
+    "orgao": "Não identificado",
+    "evidencia": "alçamento da folha de pagamento para aumentar o benefício e a remuneração, com base em argumentos de melhoria do progresso social",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-previdurb.md"
+  },
+  {
+    "problema": "inconsistência nas alíquotas de contribuição",
+    "achado": "A alíquota patronal para o tipo 'Empresario' foi constatada em valores diferentes ao longo do tempo, variando entre 9%, 9,50% e 10%.",
+    "recomendacao": "corrigir as alíquotas de contribuição inconsistentes.",
+    "orgao": "não identificado",
+    "evidencia": "\"Empresario | Alíquota patronal (1) | 10% | 10% | 10% | 10% | 10% | 10% | 10%\"",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-previdurb.md"
+  },
+  {
+    "problema": "potencial necessidade de melhorias na gestão do SISCEAB",
+    "achado": "o controle do espaço aéreo no Brasil é um serviço público, conduzido pela Forças Armadas, destoando da forma como a maioria dos países administra seus sistemas de monitoramento e controle do espaço aéreo no restante do mundo. O fato de o serviço de controle do tráfego aéreo ser prestado por órgãos do Governo Federal seria um limitador para a implementação de melhorias constantes na gestão do sistema?",
+    "recomendacao": "implementar uma avaliação contínua da eficiência e eficácia do SISCEAB",
+    "orgao": "não identificado",
+    "evidencia": "O fato de o serviço de controle do tráfego aéreo ser prestado por órgãos do Governo Federal seria um limitador para a implementação de melhorias constantes na gestão do sistema?",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-sisceab.md"
+  },
+  {
+    "problema": "Ausência de monitoramento adequado na Amazônia Legal",
+    "achado": "A área correspondente a Amazônia Legal representava os 60% do espaço aéreo brasileiro sem o adequado monitoramento e vigilância.",
+    "recomendacao": "Implementar um sistema de monitoramento adequado para a região da Amazônia Legal.",
+    "orgao": "não identificado",
+    "evidencia": "A área correspondente a Amazônia Legal representava os 60% do espaço aéreo brasileiro sem o adequado monitoramento e vigilância.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-sisceab.md"
+  },
+  {
+    "problema": "Ausência de modelo de governança eficiente para a NAV Brasil",
+    "achado": "Ainda não foi desenhado um modelo de governança da NAV e a estratégia de implementação visando mitigar sobreposições e lacunas de funções ou atividades e observando seu equilbrio orçamentário.",
+    "recomendacao": "Desenhar um modelo de governança para a NAV Brasil",
+    "orgao": "Comando da Aeronáutica, Secretaria de Coordenação e Governança das Empresas Estatais (SEST), do Ministério da Economia",
+    "evidencia": "Considerando esta nova institucionalidade ocasionada pelo advento da NAV, seria importante que o Comando da Aeronáutica, ouvindo os envolvidos julgados relevantes, desenhe<sup>17</sup>, caso ainda não o tenha feito, um modelo de governança da NAV e a estratégia de implementação visando mitigar sobreposições e lacunas de funções ou atividades e observando seu equilbrio orçamentário.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-sisceab.md"
+  },
+  {
+    "problema": "riscos de insegurança, ineficiências e irregularidades no espaço aéreo sob jurisdição do Brasil",
+    "achado": "ausência de controle adequado na operação do tráfego aéreo, como trabalho excessivo dos operadores ou monitoramento excessivo de aeronaves",
+    "recomendacao": "implementar melhorias no controle interno e nas práticas operacionais para reduzir riscos e ineficiências",
+    "orgao": "não identificado",
+    "evidencia": "\"tando as chances de colisão, ou quando um operador do tráfego aéreo trabalha por tempo maior ao que o regulamento permite ou monitora número de aeronaves maior do que o recomendado pelas boas práticas\"",
+    "pagina": 41,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-sisceab.md"
+  },
+  {
+    "problema": "irregularidades na operação do SISCEAB",
+    "achado": "ocorrência de ações ilícitas, como invasão de aeronaves não amigas ou transporte irregular de cargas",
+    "recomendacao": "implementar medidas para prevenir e combater atividades irregulares no espaço aéreo",
+    "orgao": "não identificado",
+    "evidencia": "\"outro problema a ser combatido são os atos e situações irregulares na operação do SISCEAB\"",
+    "pagina": 41,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-sisceab.md"
+  },
+  {
+    "problema": "Vinculação militar no controle do tráfego aéreo",
+    "achado": "O Comando da Aeronáutica é responsável não apenas pela execução do controle do tráfego, como pela regulamentação do controle de tráfego aéreo e navegação aérea e pela investigação de acidentes do setor de aviação civil.",
+    "recomendacao": "Separar o controle do tráfego aéreo da estrutura militar para otimizar a eficiência operacional e garantir uma gestão mais especializada.",
+    "orgao": "Comando da Aeronáutica",
+    "evidencia": "O Comando da Aeronáutica é responsável não apenas pela execução do controle do tráfego, como pela regulamentação do controle de tráfego aéreo e navegação aérea e pela investigação de acidentes do setor de aviação civil.",
+    "pagina": 64,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-sisceab.md"
+  },
+  {
+    "problema": "Ausência de estrutura lógica para monitoramento e avaliação",
+    "achado": "O modelo lógico proposto para o SISCEAB não inclui todos os componentes necessários, como explicação do problema, resultados esperados e indicadores.",
+    "recomendacao": "Desenvolver um modelo lógico completo conforme o padrão ZOPP",
+    "orgao": "não identificado",
+    "evidencia": "Portanto, o modelo lógico é instrumento auxiliar de decisão e monitoramento da execução por parte do financiador ou alocador de recursos, sendo necessários três componentes para sua construção: (i) explicação do problema e referências básicas do Programa (objetivos, público-alvo e beneficiários); (ii) estruturação do Programa para alcance de Resultados (resultados e impactos) e (iii) identificação de fatores relevantes de contexto (riscos e pressupostos).",
+    "pagina": 76,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-sisceab.md"
+  },
+  {
+    "problema": "falha na governança",
+    "achado": "indisponibilidade de informações por parte de outros países",
+    "recomendacao": "obter informações adicionais dos países envolvidos",
+    "orgao": "não identificado",
+    "evidencia": "Indisponibilidade de informações<br>por parte de outros países",
+    "pagina": 85,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-sisceab.md"
+  },
+  {
+    "problema": "Risco de ataques cibernéticos",
+    "achado": "O risco para essas entregas está associado a ataques cibernéticos aos Sistemas de Controle do tráfego aéreo brasileiro. Este tipo de prestação de serviços utiliza softwares, que por mais camadas de seguranças que possuam, estão sujeitos a interferência ilícita.",
+    "recomendacao": "Implementar medidas adicionais de segurança cibernética",
+    "orgao": "SISCEAB",
+    "evidencia": "O risco para essas entregas está associado a ataques cibernéticos aos Sistemas de Controle do tráfego aéreo brasileiro. Este tipo de prestação de serviços utiliza softwares, que por mais camadas de seguranças que possuam, estão sujeitos a interferência ilícita.",
+    "pagina": 86,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-sisceab.md"
+  },
+  {
+    "problema": "Risco de ataques cibernéticos",
+    "achado": "Ataques cibernéticos aos Sistemas de Controle do tráfego aéreo brasileiro.",
+    "recomendacao": "Implementar medidas de segurança mais robustas para proteger os sistemas de informação.",
+    "orgao": "não identificado",
+    "evidencia": "Ataques cibernéticos aos Sistemas de Controle do tráfego aéreo brasileiro.",
+    "pagina": 87,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-sisceab.md"
+  },
+  {
+    "problema": "Definição inadequada dos objetivos do programa",
+    "achado": "A ausência de definição atualizada a respeito do objetivo do programa dificulta o seu aprimoramento.",
+    "recomendacao": "avaliar a possibilidade de explicitar os objetivos do Abono Salarial na Lei nº 7.998/90",
+    "orgao": "Secretaria de Trabalho/ME",
+    "evidencia": "A ausência de definição atualizada a respeito do objetivo do programa dificulta o seu aprimoramento.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_recomendacoes-cmag-2020-abono.md"
+  },
+  {
+    "problema": "impacto operacional na implementação do Previne Brasil",
+    "achado": "dificuldades encontradas pelos municípios no processo de cadastramento da população e impactos negativos decorrentes da pandemia",
+    "recomendacao": "Avaliar as dificuldades encontradas pelos municípios no processo de cadastramento da população e definir um plano de ação para sua adequação. Adicionalmente, avaliar a necessidade de suspensão do processo de implantação do novo modelo de financiamento em decorrência dos impactos da pandemia.",
+    "orgao": "Ministério da Saúde",
+    "evidencia": "Alguns municípios têm encontrado dificuldades para o cadastramento da população no programa | Por se tratar de uma transição de modelos, a implantação do Previne Brasil tem encontrado entraves, incluindo dificuldades operacionais dos municípios no cadastramento da população e, principalmente, impactos negativos decorrentes da pandemia do coronavírus.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_recomendacoes-cmag-2020-aps.md"
+  },
+  {
+    "problema": "Dificuldade no atendimento tempestivo dos requerentes do BPC",
+    "achado": "os controles da gestão são, de modo geral, úteis ao seu propósito. Destaque-se, entretanto, que apesar da existência dos controles, a efetividade do processo de apuração de BPC com inconsistências e com indicativos de irregularidade mostra-se prejudicada em virtude das dificuldades enfrentadas pelo INSS em dar tratamento tempestivo às suas demandas.",
+    "recomendacao": "Implementar melhorias nos fluxos e procedimentos para garantir o atendimento mais rápido dos requerentes do BPC.",
+    "orgao": "INSS",
+    "evidencia": "\"os controles da gestão são, de modo geral, úteis ao seu propósito. Destaque-se, entretanto, que apesar da existência dos controles, a efetividade do processo de apuração de BPC com inconsistências e com indicativos de irregularidade mostra-se prejudicada em virtude das dificuldades enfrentadas pelo INSS em dar tratamento tempestivo às suas demandas.\"",
+    "pagina": null,
+    "arquivo_origem": "relatorio_recomendacoes-cmag-2020-bpc.md"
+  },
+  {
+    "problema": "Dificuldades na operacionalização do BPC",
+    "achado": "Foram identificados estoques elevados de BPC pendentes de análise conclusiva, bem como verificou-se que os tempos relacionados à sua operacionalização são significativamente superiores àqueles observados para outros benefícios administrados pelo INSS.",
+    "recomendacao": "Implementar procedimentos mais eficientes para a análise e concessão do BPC.",
+    "orgao": "INSS",
+    "evidencia": "Foram identificados estoques elevados de BPC pendentes de análise conclusiva, bem como verificou-se que os tempos relacionados à sua operacionalização são significativamente superiores àqueles observados para outros benefícios administrados pelo INSS.",
+    "pagina": 2,
+    "arquivo_origem": "relatorio_recomendacoes-cmag-2020-bpc.md"
+  },
+  {
+    "problema": "Ausência de governança adequada na gestão do Programa Bolsa Família",
+    "achado": "Há espaço para aprimoramento da governança das decisões, por meio de maior detalhamento de informações coletadas, aperfeiçoamento dos dados extraídos do Sistema de Condicionalidades (Sicon), estabelecimento de informes regulares e atribuição de responsabilidade para tomada de decisões.",
+    "recomendacao": "Implementar um sistema mais detalhado de governança das decisões, com maior aperfeiçoamento dos dados do Sicon, informes regulares e atribuição clara de responsabilidades.",
+    "orgao": "Ministérios da Cidadania, Educação e Saúde",
+    "evidencia": "\"Há espaço para aprimoramento da governança das decisões, por meio de maior detalhamento de informações coletadas, aperfeiçoamento dos dados extraídos do Sistema de Condicionalidades (Sicon), estabelecimento de informes regulares e atribuição de responsabilidade para tomada de decisões.\"",
+    "pagina": null,
+    "arquivo_origem": "relatorio_recomendacoes-cmag-2020-pbf.md"
+  },
+  {
+    "problema": "Ausência de reajustes nos valores dos benefícios do programa Bolsa Família",
+    "achado": "Como as evidências indicam que o programa Bolsa Família não induz respostas comportamentais adversas de magnitude preocupante, há margem para elevação em termos reais dos benefícios.",
+    "recomendacao": "estudar formas de promover a efetividade do Programa Bolsa Família",
+    "orgao": "Ministério da Cidadania",
+    "evidencia": "Como as evidências indicam que o programa Bolsa Família não induz respostas comportamentais adversas de magnitude preocupante, há margem para elevação em termos reais dos benefícios.",
+    "pagina": 4,
+    "arquivo_origem": "relatorio_recomendacoes-cmag-2020-pbf.md"
+  },
+  {
+    "problema": "Ausência de processo contínuo de aprimoramento das políticas públicas",
+    "achado": "Processo de avaliação das informações sobre o descumprimento das condicionalidades não está formalmente institucionalizado, fragilizando o aprimoramento das políticas públicas.",
+    "recomendacao": "Incluir na regulamentação das condicionalidades do Programa Bolsa Família as informações a serem coletadas e disponibilizadas para que seja possível desenvolver procedimentos de avaliação regular dos dados relativos ao descumprimento de condicionalidades pelas famílias beneficiárias.",
+    "orgao": "Ministério da Cidadania, com apoio dos Ministérios da Saúde e Educação",
+    "evidencia": "\"Processo de avaliação das informações sobre o descumprimento das condicionalidades não está formalmente institucionalizado, fragilizando o aprimoramento das políticas públicas.\"",
+    "pagina": 4,
+    "arquivo_origem": "relatorio_recomendacoes-cmag-2020-pbf.md"
+  },
+  {
+    "problema": "Necessidade de aprimoramento no acompanhamento das condicionalidades",
+    "achado": "O acompanhamento das condicionalidades de educação e de saúde no Sistema de Condicionalidades (Sicon) é amplo, mas necessita de aprimoramento para poder refletir com exatidão quais são as famílias em maior vulnerabilidade social.",
+    "recomendacao": "Desenvolver novas estratégias de abordagem que facilitem a identificação e a obtenção de informações sobre os motivos de descumprimento das condicionalidades pelas famílias beneficiárias.",
+    "orgao": "Ministério da Cidadania, com o apoio dos Ministérios da Educação e da Saúde",
+    "evidencia": "O acompanhamento das condicionalidades de educação e de saúde no Sistema de Condicionalidades (Sicon) é amplo, mas necessita de aprimoramento para poder refletir com exatidão quais são as famílias em maior vulnerabilidade social.",
+    "pagina": 5,
+    "arquivo_origem": "relatorio_recomendacoes-cmag-2020-pbf.md"
+  },
+  {
+    "problema": "Falta de mecanismos eficazes para identificar e obter informações sobre os motivos do descumprimento das condicionalidades",
+    "achado": "ovas estratégias de abordagem que facilitem a identificação e a obtenção de informações sobre os motivos de descumprimento das condicionalidades pelas famílias beneficiárias.",
+    "recomendacao": "Implementar novas estratégias para melhorar a coleta de dados sobre o descumprimento das condicionalidades.",
+    "orgao": "não identificado",
+    "evidencia": "\"ovas estratégias de abordagem que facilitem a identificação e a obtenção de informações sobre os motivos de descumprimento das condicionalidades pelas famílias beneficiárias.\"",
+    "pagina": null,
+    "arquivo_origem": "relatorio_recomendacoes-cmag-2020-pbf.md"
+  },
+  {
+    "problema": "falha no sistema de monitoramento e avaliação do PNAE",
+    "achado": "O FNDE e o MEC, em suas respectivas competências, não possuem planos de monitoramento e de avaliação estruturados que demonstrem objetivo, necessidades de informação e processos de monitoramento e avaliação da alimentação escolar ou, especificamente, do PNAE. Além disso, observase um desalinhamento entre as atividades de monitoramento, avaliação, prestação de contas e fiscalização, com forte preponderância das duas últimas.",
+    "recomendacao": "(Ao MEC) Instrumento: Portaria Promover, em conjunto com o FNDE, a elaboração de planos de monitoramento e avaliação da alimentação escolar, incluindo a aplicação dos recursos próprios dos entes federados, o controle social e a atuação do FNDE e dos entes federados na gestão do PNAE.",
+    "orgao": "MEC",
+    "evidencia": "O FNDE e o MEC, em suas respectivas competências, não possuem planos de monitoramento e de avaliação estruturados que demonstrem objetivo, necessidades de informação e processos de monitoramento e avaliação da alimentação escolar ou, especificamente, do PNAE. Além disso, observase um desalinhamento entre as atividades de monitoramento, avaliação, prestação de contas e fiscalização, com forte preponderância das duas últimas.",
+    "pagina": 5,
+    "arquivo_origem": "relatorio_recomendacoes-cmag-2020-pnae.md"
+  },
+  {
+    "problema": "Possível aprimoramento no planejamento das perícias de revisão",
+    "achado": "Foram identificados pagamentos de benefícios por incapacidade a beneficiários que não passaram por avaliação médica no INSS há mais de 2 anos.",
+    "recomendacao": "Recomenda-se ao INSS considerar as hipóteses e os prazos legais de dispensa de perícia médica para os benefícios de Auxílio-Doença, de Aposentadoria por Invalidez e de Pensão por Morte ao pensionista inválido para priorização de benefícios a serem periciados e, também, os custos relacionados à eventual consolidação de benefícios e, portanto, de pagamentos continuados a beneficiários que, se fossem submetidos à perícia, poderiam ter os benefícios cancelados.",
+    "orgao": "INSS",
+    "evidencia": "Foram identificados pagamentos de benefícios por incapacidade a beneficiários que não passaram por avaliação médica no INSS há mais de 2 anos.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_recomendacoes-cmag-2020-previdurb.md"
+  },
+  {
+    "problema": "Desafios na gestão financeira da atenção primária à saúde",
+    "achado": "A maior parte dos gastos com recursos humanos na atenção primária se torna crescente, mas a legislação brasileira impõe limites a esse tipo de gasto.",
+    "recomendacao": "Implementar estratégias para gerenciar os gastos com pessoal dentro do limite estabelecido pela Lei de Responsabilidade Fiscal.",
+    "orgao": "não identificado",
+    "evidencia": "Com isso, é natural que os gastos com recursos humanos na atenção primária sejam crescentes. Por outro lado, a legislação brasileira impõe limites a esse tipo de gasto. O principal referencial nesse sentido é a Lei de Responsabilidade Fiscal (LRF), que define que a despesa total com pessoal não pode ultrapassar 60% da receita corrente líquida do município.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-aps.md"
+  },
+  {
+    "problema": "Ausência de expansão da participação federal no financiamento da APS",
+    "achado": "Os dados dessa série história indicam que há uma tendência de ampliação real dos valores federais aplicados, embora outros estudos indicem que a participação federal no financiamento da APS não esteja em expansão ao longo dos anos.",
+    "recomendacao": "Realizar um estudo mais aprofundado para entender as razões subjacentes à tendência de ampliação real dos valores federais aplicados, mas ausência de expansão da participação federal no financiamento da APS.",
+    "orgao": "não identificado",
+    "evidencia": "Os dados dessa série história indicam que há uma tendência de ampliação real dos valores federais aplicados, embora outros estudos indicem que a participação federal no financimento da APS não esteja em expansão ao longo dos anos.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-aps.md"
+  },
+  {
+    "problema": "falha na distribuição geográfica dos profissionais de saúde",
+    "achado": "o país ainda convive com locais de hiperconcentração de profissionais e com verdadeiros 'deserts médicos', com áreas e municípios desassistidos ou com serviços e estruturas do SUS nas quais faltam médicos ou há dificuldade de retenção e reposição de profissionais",
+    "recomendacao": "implementar políticas para melhorar a distribuição geográfica dos profissionais de saúde",
+    "orgao": "não identificado",
+    "evidencia": "\"o país ainda convive com locais de hiperconcentração de profissionais e com verdadeiros 'deserts médicos', com áreas e municípios desassistidos ou com serviços e estruturas do SUS nas quais faltam médicos ou há dificuldade de retenção e reposição de profissionais\" (Scheffer et al, 2020, p. 163).",
+    "pagina": 41,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-aps.md"
+  },
+  {
+    "problema": "Diferenças regionais no tempo de permanência dos profissionais",
+    "achado": "O maior tempo médio de permanência em unidades de atenção primária foi na região Nordeste, enquanto o maior tempo médio de permanência na mesma equipe foi na região Nordeste.",
+    "recomendacao": "Implementar políticas para melhorar a estabilidade profissional nos demais regionais.",
+    "orgao": "Ministério da Saúde",
+    "evidencia": "Para os postos de trabalho de enfermeiros, o tempo médio de permanência em unidades de atenção primária foi maior na região Sul, mas o maior tempo médio de permanência na mesma equipe de atenção primária foi na região Nordeste.",
+    "pagina": 44,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-aps.md"
+  },
+  {
+    "problema": "falha na valorização salarial dos enfermeiros",
+    "achado": "sua remuneração média apresentar perdas relativas à de médicos e redução da diferença em relação à de técnicos ou auxiliares de enfermagem",
+    "recomendacao": "avaliar o impacto das políticas de provimento e interiorização das faculdades de medicina e enfermagem sobre a fixação desses profissionais nas regiões com maiores problemas de provimento e menor tempo de permanência na atenção primária",
+    "orgao": "Ministério da Saúde",
+    "evidencia": "\"os têm visto sua remuneração média apresentar perdas relativas à de médicos e redução da diferença em relação à de técnicos ou auxiliares de enfermagem. Assim, mesmo com contratos de emprego com maior grau de formalidade, o que se observa é que o tempo médio de permanência contínuo dos enfermeiros na atenção primária e nas equipes de atenção primária não tem sido muito maior que aquele de médicos.\"",
+    "pagina": 46,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-aps.md"
+  },
+  {
+    "problema": "Ineficiência na cobertura populacional de equipes homologadas",
+    "achado": "A cobertura populacional de equipes homologadas ainda estava bem abaixo do teto de cadastro na maioria das regiões.",
+    "recomendacao": "Cadastrar a população prevista no parâmetro populacional das equipes homologadas, em todas as regiões.",
+    "orgao": "não identificado",
+    "evidencia": "A cobertura populacional de equipes homologadas ainda estava bem abaixo do teto de cadastro na maioria das regiões. Até o final de 2020 foram cadastradas 122,5 milhões de pessoas, 58% da população total do País.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-aps.md"
+  },
+  {
+    "problema": "Perda de recursos financeiros para os municípios",
+    "achado": "Os municípios da região Nordeste, especialmente os de menor porte populacional, teriam uma perda média de 8,6% em comparação com o valor transferido de 2019.",
+    "recomendacao": "Implementar medidas para mitigar as perdas financeiras nos municípios afetados pela nova modalidade de transferência.",
+    "orgao": "Ministério da Saúde",
+    "evidencia": "Os municípios da região Nordeste, especialmente os de menor porte populacional, teriam uma perda média de 8,6% em comparação com o valor transferido de 2019.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-aps.md"
+  },
+  {
+    "problema": "Possível manutenção indevida do benefício de saque anual",
+    "achado": "A sistemática anterior à prevista na CF1988 permitia, ao trabalhador que recebesse até 5 salários mínimos, o saque de 1 salário mínimo anual das contas individuais do PIS-PASEP, independentemente das hipóteses de saque previstas nos parágrafos 1º e 2º do art 4º.",
+    "recomendacao": "Implementar regras mais rigorosas para o saque dos fundos",
+    "orgao": "não identificado",
+    "evidencia": "\"A sistemática anterior à prevista na CF1988 permitia, ao trabalhador que recebesse até 5 salários mínimos, o saque de 1 salário mínimo anual das contas individuais do PIS-PASEP, independentemente das hipóteses de saque previstas nos parágrafos 1º e 2º do art 4º.\"",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-abono.md"
+  },
+  {
+    "problema": "Ausência de programas 'in-work benefits' no Brasil",
+    "achado": "A UEMS não possui programas 'in-work benefits' desenhados para prover suplementação de renda, condicionada ao trabalho, para famílias ou indivíduos em situação de vulnerabilidade.",
+    "recomendacao": "Implementar programas 'in-work benefits' no Brasil",
+    "orgao": "UEMS (União Estadual de Municípios de São Paulo)",
+    "evidencia": "\"uemas de bem-estar social desenhados para prover suplementação de renda, condicionada ao trabalho, para famílias ou indivíduos em situação de vulnerabilidade\".",
+    "pagina": 14,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-abono.md"
+  },
+  {
+    "problema": "Ausência de critérios específicos para elegibilidade",
+    "achado": "A restrição de elegibilidade em função do salário, tal como adotada pelo Abono, é menos comum. Apenas 6 políticas, entre as 40 analisadas, tem essa característica, sendo que, dentre essas, 3 possuem somente esse critério de acesso (Bélgica, Alemanha e Eslováquia).",
+    "recomendacao": "Implementar critérios mais específicos para a elegibilidade do Abono Salarial.",
+    "orgao": "não identificado",
+    "evidencia": "\"A restrição de elegibilidade em função do salário, tal como adotada pelo Abono, é menos comum. Apenas 6 políticas, entre as 40 analisadas, tem essa característica, sendo que, dentre esses, 3 possuem somente esse critério de acesso (Bélgica, Alemanha e Eslováquia).\"",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-abono.md"
+  },
+  {
+    "problema": "Ausência de alinhamento tributário entre os programas",
+    "achado": "o Abono Salarial, ao aumentar o salário líquido do trabalhador de menor renda, funciona de forma similar a uma dedução tributária – à exceção da defasagem observada no pagamento do Abono. Nesse sentido, o Abono pode ser também visto como uma política 'alternativa' a uma redução das alíquotas tributárias incidentes sobre a renda ou sobre a própria contribuição previdenciária.",
+    "recomendacao": "alinhamento dos programas para evitar duplicidade de benefícios",
+    "orgao": "não identificado",
+    "evidencia": "o Abono Salarial, ao aumentar o salário líquido do trabalhador de menor renda, funciona de forma similar a uma dedução tributária – à exceção da defasagem observada no pagamento do Abono. Nesse sentido, o Abono pode ser também visto como uma política 'alternativa' a uma redução das alíquotas tributárias incidentes sobre a renda ou sobre a própria contribuição previdenciária.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-abono.md"
+  },
+  {
+    "problema": "baixa capacidade de poupança e formação de patrimônio dos trabalhadores de menor renda",
+    "achado": "A Árvore do Problema construída apresenta como problema central a 'baixa capacidade de poupança e formação de patrimônio dos trabalhadores de menor renda'.",
+    "recomendacao": "Implementar políticas que ataquem as causas precedentes do problema central.",
+    "orgao": "não identificado",
+    "evidencia": "A Árvore do Problema construída apresenta como problema central a 'baixa capacidade de poupança e formação de patrimônio dos trabalhadores de menor renda'.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-abono.md"
+  },
+  {
+    "problema": "baixa capacidade de poupança e formação de patrimônio dos trabalhadores de menor renda",
+    "achado": "um déficit de acúmulo de patrimônio dos trabalhadores formais de baixa renda.",
+    "recomendacao": "implementar políticas para aumentar a capacidade de poupança e formação de patrimônio dos trabalhadores de menor renda.",
+    "orgao": "não identificado",
+    "evidencia": "um déficit de acúmulo de patrimônio dos trabalhadores formais de baixa renda. Entretanto, parece seguro afirmar que a inflação elevada das décadas de 1970 e 1980, associada a uma dificuldade de acesso a contas bancárias e outros instrumentos de proteção financeira, tornava as contas individuais do PIS/PASEP (e do FGTS) importantes mecanismos de preservação do patrimônio dos trabalhadores formais.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-abono.md"
+  },
+  {
+    "problema": "Ausência de evidências específicas sobre os efeitos do Abono Salarial no Brasil",
+    "achado": "Apesar da inexistência de evidências empíricas relativa aos efeitos do Abono, existem fortes evidências de que a permanência no emprego formal é afetada por incentivos financeiros.",
+    "recomendacao": "Realizar estudos empíricos para avaliar os impactos do programa no Brasil.",
+    "orgao": "não identificado",
+    "evidencia": "Apesar da inexistência de evidências empíricas relativa aos efeitos do Abono, existem fortes evidências de que a permanência no emprego formal é afetada por incentivos financeiros.",
+    "pagina": 41,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-abono.md"
+  },
+  {
+    "problema": "Ausência de controle eficaz na identificação do impacto do Abono Salarial",
+    "achado": "A principal dificuldade em estimar o efeito de políticas públicas sobre alguma variável de interesse consiste no fato de que a elegibilidade à política nunca é aleatória, dado que, via de regra, a própria escolha de seu público-alvo se dá com base em alguma característica compartilhada pelos indivíduos a ele pertencentes.",
+    "recomendacao": "Realizar experimentos randomizados para melhorar a avaliação do impacto do Abono Salarial",
+    "orgao": "não identificado",
+    "evidencia": "A principal dificuldade em estimar o efeito de políticas públicas sobre alguma variável de interesse consiste no fato de que a elegibilidade à política nunca é aleatória, dado que, via de regra, a própria escolha de seu público-alvo se dá com base em alguma característica compartilhada pelos indivíduos a ele pertencentes.",
+    "pagina": null,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-abono.md"
+  },
+  {
+    "problema": "Ausência de impacto significativo do Abono Salarial na empregabilidade de subgrupos específicos",
+    "achado": "Não foi verificado efeito significativo do Abono Salarial sobre a empregabilidade desses subgrupos.",
+    "recomendacao": "Realizar estudos adicionais para entender melhor os efeitos do abono em diferentes grupos demográficos.",
+    "orgao": "não identificado",
+    "evidencia": "ixa escolaridade. Entretanto, não foi verificado efeito significativo do Abono Salarial sobre a empregabilidade desses subgrupos.",
+    "pagina": 49,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-abono.md"
+  },
+  {
+    "problema": "Ausência de mecanismos de controle interno",
+    "achado": "Ausência de mecanismos de controle interno relativos à supervisão do processo de identificação de beneficiários.",
+    "recomendacao": "Implementar rotinas de controle para validação das atividades exercidas no processo de identificação de beneficiários.",
+    "orgao": "Secretaria Especial de Fazenda, do Ministério da Economia",
+    "evidencia": "\"Conforme foi verificado a partir de inspeções realizadas no Ministério da Economia, as atividades realizadas no âmbito do processo de identificação de beneficiários do Abono Salarial estão restritas à aprovação das rotinas executadas pelos agentes operadores e à gestão e fiscalização contratual. No entanto, verificou-se que os gestores não têm acesso aos sistemas operacionais e não há rotinas de controle para respaldar a validação das atividades exercidas, o que implica em alto nível de assimetria de informações e risco para os gestores responsáveis pela validação.\"",
+    "pagina": 55,
+    "arquivo_origem": "relatorio_avaliacao-cmag-2020-abono.md"
+  }
+]
