@@ -44,7 +44,7 @@ class EmbeddingIndex:
         return list(response.embeddings[0].values)
 
 
-    # --- 3. Busca por Similaridade (Cosine Similarity via Neo4j) ---
+    # --- 2. Busca por Similaridade (Cosine Similarity via Neo4j) ---
     def busca_semantica(self, query: str, top_k: int = 8) -> list:
         if not self._built:
             raise RuntimeError("Neo4j indisponível.")
@@ -83,7 +83,7 @@ class EmbeddingIndex:
                 })
         return results
 
-    # --- 4. Formatação para o Agente ---
+    # --- 3. Formatação para o Agente ---
     def busca_semantica_formatada(self, query: str, top_k: int = 8) -> str:
         results = self.busca_semantica(query, top_k=top_k)
         if not results:

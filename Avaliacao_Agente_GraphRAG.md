@@ -1,0 +1,17 @@
+### Avaliação do Agente Graph RAG
+
+| Pergunta | Precisão dos trechos | Clareza da resposta | Qualidade da citação | Total | Observações |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Pergunta 1** (Reforço da governança) | 2 | 2 | 2 | **6** | Resposta boa/confiável. O agente sintetizou adequadamente a relação de causa e efeito entre os achados (falhas) e a recomendação. |
+| **Pergunta 2** (Financiamento MAC e desigualdades) | 2 | 2 | 2 | **6** | Resposta boa/confiável. Há aderência estrita entre o trecho recuperado e a justificativa fornecida na resposta. |
+| **Pergunta 3** (Problemas de acesso à alta complexidade) | 2 | 2 | 2 | **6** | Resposta boa/confiável. A estruturação no formato Problema/Achado/Recomendação facilitou a rastreabilidade exigida para a tarefa. |
+| **Pergunta 4** (Focalização do Abono Salarial) | 2 | 2 | 2 | **6** | Resposta boa/confiável. O agente fez uso correto dos dados quantitativos (6 políticas, 40 analisadas) presentes no contexto para justificar o argumento. |
+| **Pergunta 5** (Inconsistências no Abono Salarial) | 2 | 2 | 2 | **6** | Resposta boa/confiável. Excelente mapeamento de múltiplos problemas e suas respectivas recomendações corretivas fundamentadas nas fontes. |
+| **Pergunta 6** (Papel da Atenção Primária no SUS) | 1 | 2 | 2 | **5** | Resposta parcialmente adequada. Os trechos recuperados falharam em trazer a definição conceitual do papel central da APS solicitada na pergunta. O agente teve o mérito de admitir a limitação do contexto em vez de inventar dados. |
+| **Pergunta 7** (Financiamento e permanência na APS) | 2 | 2 | 1 | **5** | Resposta parcialmente adequada. O último trecho recuperado (*Problema: Perda de recursos financeiros para os municípios*) foi cortado de forma abrupta e não apresentou a tag final com a indicação da fonte/órgão, quebrando o padrão de citação. |
+| **Pergunta 8** (Objetivo e elegibilidade do Bolsa Família) | 1 | 2 | 2 | **5** | Resposta parcialmente adequada. Houve uma lacuna na recuperação de informação (RAG): os trechos não continham os dados para responder "quem são as famílias elegíveis". O agente apontou a falha corretamente. |
+| **Pergunta 9** (Efetividade do PBF) | 2 | 2 | 2 | **6** | Resposta boa/confiável. O agente conectou bem a ausência de efeitos adversos com a recomendação para elevar benefícios. |
+| **Pergunta 10** (Objetivo e financiamento do PNAE) | 2 | 2 | 2 | **6** | Resposta boa/confiável. Os dilemas orçamentários e a regressividade apontados nos trechos sustentam de forma objetiva a conclusão gerada. |
+| **Pergunta 11** (Agricultura familiar e controle no PNAE) | 2 | 2 | 2 | **6** | Resposta boa/confiável. As falhas locais (municípios citados) e federais (FNDE/MEC) foram devidamente segregadas e fundamentadas no texto. |
+| **Pergunta 12** (Prazos de validade de benefícios) | 2 | 2 | 2 | **6** | Resposta boa/confiável. Respondeu de forma direta ("não estão sendo plenamente observados") e utilizou os achados de falta de perícia para justificar a resposta. |
+| **Pergunta 13** (Indicadores de adequação e equidade) | 2 | 2 | 2 | **6** | Resposta boa/confiável. Extração precisa de entidades complexas (TR para RPPS e TIR para RGPS) e suas respectivas limitações técnicas ou inconsistências de banco de dados. |
