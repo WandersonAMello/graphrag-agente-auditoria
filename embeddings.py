@@ -16,7 +16,7 @@ EMBEDDING_MODEL = "gemini-embedding-001"
 class EmbeddingIndex:
     """Índice de embeddings semânticos utilizando Vector Search do Neo4j."""
 
-    def __init__(self, json_path: str = None, api_key: Optional[str] = None):
+    def __init__(self, api_key: Optional[str] = None):
         self.api_key = api_key or os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")
         
         uri = os.getenv("NEO4J_URI", "bolt://localhost:7687")
@@ -43,22 +43,6 @@ class EmbeddingIndex:
         response = client.models.embed_content(model=EMBEDDING_MODEL, contents=[query])
         return list(response.embeddings[0].values)
 
-    # --- 2. Cacheamento (Economia e Velocidade) ---
-    def construir_ou_carregar(self, force_rebuild: bool = False) -> int:
-        """
-        Nesta arquitetura com Neo4j, o cacheamento não é mais necessário em arquivo JSON.
-        Os embeddings já estão permanentemente salvos no banco de dados e indexados.
-        """
-        if not self._built:
-            raise RuntimeError("Conexão com Neo4j não estabelecida.")
-        print("[Embeddings] Utilizando Vector Index nativo do Neo4j. Nenhum cache local necessário.")
-        
-        # Apenas retornamos a contagem de achados vetorizados como verificação
-        with self.driver.session() as session:
-            res = session.run("MATCH (a:Achado) WHERE a.embedding IS NOT NULL RETURN count(a) AS c").single()
-            count = res["c"]
-        print(f"[Embeddings] {count} itens vetorizados detectados no Neo4j.")
-        return count
 
     # --- 3. Busca por Similaridade (Cosine Similarity via Neo4j) ---
     def busca_semantica(self, query: str, top_k: int = 8) -> list:

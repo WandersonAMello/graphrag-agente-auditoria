@@ -19,12 +19,7 @@ from agno.models.openrouter import OpenRouter
 from agno.os import AgentOS
 from agno.os.interfaces.agui import AGUI
 
-# Determinar caminho do JSON de entidades
-# 1. Tenta encontrar relativo ao workspace do usuário
-# 2. Tenta encontrar absoluto se fornecido
-WORKSPACE_ROOT = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_JSON_PATH = os.path.join(WORKSPACE_ROOT, "GraphRAG", "resultado_entidades_final.json")
-DEFAULT_ESTRUTURAL_PATH = os.path.join(WORKSPACE_ROOT, "Grafo", "graphrag_resultado.json")
+# Os dados agora residem no Neo4j, caminhos de JSON foram descontinuados
 
 def get_model():
     """Detecta as chaves disponíveis e retorna o modelo apropriado."""
@@ -42,19 +37,17 @@ def get_model():
         print("[INFO] Nenhuma chave encontrada em .env local. Tentando inicialização do Gemini com credenciais do sistema.")
         return Gemini(id="gemini-2.5-flash")
 
-def build_agent(json_path, estrutural_path=None, session_id=None):
+def build_agent(session_id=None):
     # --- 1. Inicialização (Boot) ---
-    # Inicializar o indexador do Grafo em Memória
-    print(f"[INFO] Carregando grafo a partir de: {json_path}")
-    graph_index = GraphRAGIndex(json_path, estrutural_path)
+    # Inicializar a conexão estrutural com Neo4j
+    print("[INFO] Conectando ao Banco de Dados de Grafos...")
+    graph_index = GraphRAGIndex()
 
-    # Inicializar índice de embeddings semânticos (carrega cache ou calcula)
+    # Inicializar índice de embeddings semânticos
     gemini_key = os.getenv("GEMINI_API_KEY")
-    embedding_index = EmbeddingIndex(json_path, api_key=gemini_key)
-    try:
-        embedding_index.construir_ou_carregar()
-    except Exception as e:
-        print(f"[WARN] Embeddings indisponíveis (sem GEMINI_API_KEY?): {e}")
+    embedding_index = EmbeddingIndex(api_key=gemini_key)
+    if not embedding_index._built:
+        print("[WARN] Embeddings indisponíveis (verifique a conexão ou chave da API).")
         embedding_index = None
 
     # Mostrar estatísticas iniciais do grafo carregado
@@ -235,24 +228,12 @@ def cli_chat(agent):
 
 def main():
     parser = argparse.ArgumentParser(description="Agente GraphRAG Agno")
-    parser.add_argument("--json", type=str, default=DEFAULT_JSON_PATH, help="Caminho do arquivo JSON contendo as entidades.")
-    parser.add_argument("--estrutural", type=str, default=DEFAULT_ESTRUTURAL_PATH, help="Caminho do arquivo JSON contendo as métricas do pipeline estrutural.")
     parser.add_argument("--session", type=str, help="ID da sessão para continuar um chat salvo.")
     parser.add_argument("--query", type=str, help="Pergunta direta (roda uma vez e finaliza).")
     parser.add_argument("--gui", action="store_true", help="Inicia o AgentOS com a interface gráfica AGUI.")
     args = parser.parse_args()
 
-    json_path = os.path.abspath(args.json)
-    if not os.path.exists(json_path):
-        print(f"[ERRO] O arquivo {json_path} não foi encontrado.")
-        print(f"Por favor, verifique se executou a partir da pasta correta ou utilize o argumento --json.")
-        sys.exit(1)
-        
-    estrutural_path = os.path.abspath(args.estrutural) if args.estrutural else None
-    if estrutural_path and not os.path.exists(estrutural_path):
-        print(f"[WARN] O arquivo de métricas estruturais {estrutural_path} não foi encontrado. O agente rodará sem essas métricas extras.")
-
-    agent = build_agent(json_path, estrutural_path, session_id=args.session)
+    agent = build_agent(session_id=args.session)
 
     if args.gui:
         print("[INFO] Iniciando AgentOS com interface web na porta 8200...")

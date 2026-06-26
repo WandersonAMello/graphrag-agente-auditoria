@@ -4,9 +4,7 @@ from collections import defaultdict
 from neo4j import GraphDatabase
 
 class GraphRAGIndex:
-    def __init__(self, json_path: str = None, estrutural_path: str = None):
-        self.json_path = json_path
-        self.estrutural_path = estrutural_path
+    def __init__(self):
         
         # --- 1. Conexão com o Neo4j ---
         uri = os.getenv("NEO4J_URI", "bolt://localhost:7687")
