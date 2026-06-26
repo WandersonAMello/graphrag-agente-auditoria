@@ -11,6 +11,7 @@ class GraphRAGIndex:
         self.grafo = nx.Graph()
         self._carregar_dados()
 
+    # --- 1. Ingestão e Montagem (Tradução de Linhas para Nós) ---
     def _carregar_dados(self):
         if not os.path.exists(self.json_path):
             raise FileNotFoundError(f"Arquivo JSON não encontrado no caminho: {self.json_path}")
@@ -87,6 +88,7 @@ class GraphRAGIndex:
                     self.grafo.add_node(doc_id, name=doc_clean, type="Documento")
                 self.grafo.add_edge(achado_id, doc_id, relation="EXTRAIDO_DE")
 
+    # --- 2. Ferramentas de "Query" Estrutural (As Buscas) ---
     def buscar_nos(self, termo: str) -> list:
         """Busca nós que correspondam textualmente ao termo consultado (no nome ou atributos)."""
         termo_lower = termo.lower()
@@ -233,6 +235,7 @@ class GraphRAGIndex:
                 })
         return connections
 
+    # --- 3. Geração de Relatórios (Markdown) ---
     def obter_subgrafo_local_markdown(self, node_id: str) -> str:
         """Retorna uma representação legível em Markdown do nó e seus vizinhos imediatos."""
         if node_id not in self.grafo:

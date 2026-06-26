@@ -46,6 +46,7 @@ def _cosine_similarity(a, b) -> float:
         return dot / (norm_a * norm_b)
 
 
+# --- 1. Criação de Embeddings (Vetorização) ---
 def _embed_texts_google(texts: list, api_key: str) -> list:
     from google import genai
     client = genai.Client(api_key=api_key)
@@ -79,6 +80,7 @@ class EmbeddingIndex:
         self._index: list = []
         self._built = False
 
+    # --- 2. Cacheamento (Economia e Velocidade) ---
     def construir_ou_carregar(self, force_rebuild: bool = False) -> int:
         if not force_rebuild and os.path.exists(self.cache_path):
             print(f"[Embeddings] Carregando cache: {self.cache_path}")
@@ -139,6 +141,7 @@ class EmbeddingIndex:
             rec["embedding"] = emb
         self._index = records
 
+    # --- 3. Busca por Similaridade (Cosine Similarity) ---
     def busca_semantica(self, query: str, top_k: int = 8) -> list:
         if not self._built:
             raise RuntimeError("Chame build_or_load() antes.")
@@ -163,6 +166,7 @@ class EmbeddingIndex:
         scored.sort(key=lambda x: x[0], reverse=True)
         return [{"score": round(s, 4), **item} for s, item in scored[:top_k]]
 
+    # --- 4. Formatação para o Agente ---
     def busca_semantica_formatada(self, query: str, top_k: int = 8) -> str:
         results = self.busca_semantica(query, top_k=top_k)
         if not results:

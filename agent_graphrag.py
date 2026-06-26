@@ -43,6 +43,7 @@ def get_model():
         return Gemini(id="gemini-2.5-flash")
 
 def build_agent(json_path, estrutural_path=None, session_id=None):
+    # --- 1. Inicialização (Boot) ---
     # Inicializar o indexador do Grafo em Memória
     print(f"[INFO] Carregando grafo a partir de: {json_path}")
     graph_index = GraphRAGIndex(json_path, estrutural_path)
@@ -62,6 +63,7 @@ def build_agent(json_path, estrutural_path=None, session_id=None):
     print(stats)
     print("-" * 50)
 
+    # --- 2. A Tomada de Decisão (Agent Raciocinando e Tools) ---
     # Definir ferramentas (Tools) que serão expostas ao agente
     def busca_semantica_grafo(termo: str, top_k: int = 8) -> str:
         """
@@ -154,6 +156,7 @@ def build_agent(json_path, estrutural_path=None, session_id=None):
     # Inicializar o modelo LLM
     model = get_model()
 
+    # --- 3. Síntese e Resposta (Cérebro do Agente) ---
     # Criar o agente Agno
     agent = Agent(
         model=model,
