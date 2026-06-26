@@ -1,117 +1,64 @@
 import json
 import os
 from collections import defaultdict
-import networkx as nx
+from neo4j import GraphDatabase
 
 class GraphRAGIndex:
-    def __init__(self, json_path: str, estrutural_path: str = None):
+    def __init__(self, json_path: str = None, estrutural_path: str = None):
         self.json_path = json_path
         self.estrutural_path = estrutural_path
-        # Inicializa um grafo não-direcionado do NetworkX
-        self.grafo = nx.Graph()
-        self._carregar_dados()
+        
+        # --- 1. Conexão com o Neo4j ---
+        uri = os.getenv("NEO4J_URI", "bolt://localhost:7687")
+        user = os.getenv("NEO4J_USER", "neo4j")
+        password = os.getenv("NEO4J_PASSWORD", "neo4j")
+        
+        try:
+            self.driver = GraphDatabase.driver(uri, auth=(user, password))
+            # Test connection
+            self.driver.verify_connectivity()
+            print("[GraphRAGIndex] Conectado ao Neo4j com sucesso.")
+        except Exception as e:
+            print(f"[GraphRAGIndex] Erro ao conectar no Neo4j: {e}")
+            self.driver = None
 
-    # --- 1. Ingestão e Montagem (Tradução de Linhas para Nós) ---
-    def _carregar_dados(self):
-        if not os.path.exists(self.json_path):
-            raise FileNotFoundError(f"Arquivo JSON não encontrado no caminho: {self.json_path}")
-            
-        with open(self.json_path, 'r', encoding='utf-8') as f:
-            data = json.load(f)
-
-        meta_nos = {}
-        if self.estrutural_path and os.path.exists(self.estrutural_path):
-            with open(self.estrutural_path, 'r', encoding='utf-8') as f:
-                dados_estruturais = json.load(f)
-                for no in dados_estruturais.get("nos", []):
-                    # Indexa pelo rotulo (nome) minúsculo para facilitar o match
-                    meta_nos[no.get("rotulo", "").strip().lower()] = no
-
-        for idx, item in enumerate(data):
-            achado_id = f"Achado_{idx}"
-            achado_text = item.get("achado") or ""
-            problema = item.get("problema") or ""
-            recomendacao = item.get("recomendacao") or ""
-            orgao = item.get("orgao") or ""
-            evidencia = item.get("evidencia") or ""
-            pagina = item.get("pagina")
-            arquivo_origem = item.get("arquivo_origem") or ""
-
-            # 1. Adicionar nó do Achado com propriedades detalhadas
-            self.grafo.add_node(
-                achado_id,
-                name=f"Achado #{idx + 1}",
-                type="Achado",
-                texto=achado_text,
-                evidencia=evidencia,
-                pagina=pagina,
-                arquivo_origem=arquivo_origem
-            )
-
-            # 2. Adicionar nó do Órgão e criar aresta
-            if orgao and orgao.strip().lower() != "não identificado":
-                orgao_clean = orgao.strip()
-                orgao_id = f"Orgao_{orgao_clean.replace(' ', '_')}"
-                if orgao_id not in self.grafo:
-                    metrica = meta_nos.get(orgao_clean.lower(), {})
-                    self.grafo.add_node(
-                        orgao_id, 
-                        name=orgao_clean, 
-                        type="Orgao",
-                        comunidade=metrica.get("comunidade"),
-                        centralidade_grau=metrica.get("centralidade_grau", 0.0),
-                        centralidade_intermediacao=metrica.get("centralidade_intermediacao", 0.0)
-                    )
-                self.grafo.add_edge(achado_id, orgao_id, relation="CONSTATADO_EM")
-
-            # 3. Adicionar nó do Problema e criar aresta
-            if problema and problema.strip():
-                prob_clean = problema.strip()
-                prob_id = f"Problema_{hash(prob_clean) & 0xffffffff}"
-                if prob_id not in self.grafo:
-                    self.grafo.add_node(prob_id, name=prob_clean, type="Problema")
-                self.grafo.add_edge(achado_id, prob_id, relation="APRESENTA_PROBLEMA")
-
-            # 4. Adicionar nó da Recomendação e criar aresta
-            if recomendacao and recomendacao.strip():
-                rec_clean = recomendacao.strip()
-                rec_id = f"Recomendacao_{hash(rec_clean) & 0xffffffff}"
-                if rec_id not in self.grafo:
-                    self.grafo.add_node(rec_id, name=rec_clean, type="Recomendacao")
-                self.grafo.add_edge(achado_id, rec_id, relation="SUGERE_RECOMENDACAO")
-
-            # 5. Adicionar nó do Documento e criar aresta
-            if arquivo_origem and arquivo_origem.strip():
-                doc_clean = arquivo_origem.strip()
-                doc_id = f"Documento_{doc_clean.replace('.', '_')}"
-                if doc_id not in self.grafo:
-                    self.grafo.add_node(doc_id, name=doc_clean, type="Documento")
-                self.grafo.add_edge(achado_id, doc_id, relation="EXTRAIDO_DE")
+    def close(self):
+        if self.driver:
+            self.driver.close()
 
     # --- 2. Ferramentas de "Query" Estrutural (As Buscas) ---
     def buscar_nos(self, termo: str) -> list:
         """Busca nós que correspondam textualmente ao termo consultado (no nome ou atributos)."""
+        if not self.driver: return []
+        
         termo_lower = termo.lower()
+        # No Neo4j, buscamos usando toLower e CONTAINS em propriedades de texto.
+        # Buscamos nas labels Achado, Orgao, Problema, Recomendacao, Documento.
+        query = """
+        MATCH (n)
+        WHERE toLower(n.name) CONTAINS $termo
+           OR toLower(n.texto) CONTAINS $termo
+           OR toLower(n.evidencia) CONTAINS $termo
+        RETURN id(n) AS id_num, n.id AS id, n.name AS name, labels(n)[0] AS type, properties(n) AS props
+        """
+        
         resultados = []
-        for no_id, dados in self.grafo.nodes(data=True):
-            # Buscar no nome
-            match = termo_lower in dados.get("name", "").lower()
-            
-            # Buscar nos outros atributos (texto do achado, evidência, etc.)
-            if not match:
-                for k, v in dados.items():
-                    if k not in ("name", "type") and v and termo_lower in str(v).lower():
-                        match = True
-                        break
-            
-            if match:
-                propriedades = {k: v for k, v in dados.items() if k not in ("name", "type")}
+        with self.driver.session() as session:
+            result = session.run(query, termo=termo_lower)
+            for record in result:
+                props = record["props"]
+                # Removemos propriedades grandes ou de controle
+                if "embedding" in props: del props["embedding"]
+                if "name" in props: del props["name"]
+                if "type" in props: del props["type"]
+                
                 resultados.append({
-                    "id": no_id,
-                    "name": dados.get("name"),
-                    "type": dados.get("type"),
-                    "properties": propriedades
+                    "id": record["id"],
+                    "name": record["name"],
+                    "type": record["type"],
+                    "properties": props
                 })
+                
         return resultados
 
     def obter_todos_achados_por_programa(self, palavra_chave_programa: str) -> str:
@@ -119,45 +66,38 @@ class GraphRAGIndex:
         Varredura global: retorna TODOS os Achados do grafo cujo documento de origem
         contenha o termo informado (ex: 'pnae', 'bpc', 'aps', 'abono').
         Agrupa os resultados por Problema, Achado, Evidência, Recomendação e Órgão.
-        Use esta ferramenta quando a pergunta exigir uma visão completa e agregada
-        de um programa ou política pública.
         """
+        if not self.driver: return "Erro: Sem conexão com Neo4j."
+        
         keyword_lower = palavra_chave_programa.lower()
+        
+        query = """
+        MATCH (a:Achado)
+        WHERE toLower(a.arquivo_origem) CONTAINS $keyword
+           OR toLower(a.texto) CONTAINS $keyword
+           OR toLower(a.evidencia) CONTAINS $keyword
+        OPTIONAL MATCH (a)-[:CONSTATADO_EM]->(o:Orgao)
+        OPTIONAL MATCH (a)-[:APRESENTA_PROBLEMA]->(p:Problema)
+        OPTIONAL MATCH (a)-[:SUGERE_RECOMENDACAO]->(r:Recomendacao)
+        RETURN a.name AS name, a.texto AS texto, a.evidencia AS evidencia, 
+               a.pagina AS pagina, a.arquivo_origem AS arquivo_origem,
+               o.name AS orgao, p.name AS problema, r.name AS recomendacao
+        """
+        
         achados = []
-
-        for node_id, data in self.grafo.nodes(data=True):
-            if data.get("type") != "Achado":
-                continue
-            origem = data.get("arquivo_origem", "") or ""
-            texto = data.get("texto", "") or ""
-            evidencia = data.get("evidencia", "") or ""
-            if keyword_lower not in origem.lower() and keyword_lower not in texto.lower() and keyword_lower not in evidencia.lower():
-                continue
-
-            # Coletar vizinhos
-            orgao = ""
-            problema = ""
-            recomendacao = ""
-            for neighbor in self.grafo.neighbors(node_id):
-                ntype = self.grafo.nodes[neighbor].get("type")
-                nname = self.grafo.nodes[neighbor].get("name", "")
-                if ntype == "Orgao":
-                    orgao = nname
-                elif ntype == "Problema":
-                    problema = nname
-                elif ntype == "Recomendacao":
-                    recomendacao = nname
-
-            achados.append({
-                "name": data.get("name"),
-                "texto": texto,
-                "evidencia": evidencia,
-                "pagina": data.get("pagina"),
-                "arquivo_origem": origem,
-                "orgao": orgao,
-                "problema": problema,
-                "recomendacao": recomendacao,
-            })
+        with self.driver.session() as session:
+            result = session.run(query, keyword=keyword_lower)
+            for record in result:
+                achados.append({
+                    "name": record["name"],
+                    "texto": record["texto"],
+                    "evidencia": record["evidencia"],
+                    "pagina": record["pagina"],
+                    "arquivo_origem": record["arquivo_origem"],
+                    "orgao": record["orgao"] or "",
+                    "problema": record["problema"] or "",
+                    "recomendacao": record["recomendacao"] or "",
+                })
 
         if not achados:
             return f"Nenhum achado encontrado no grafo para o programa/termo '{palavra_chave_programa}'."
@@ -177,32 +117,35 @@ class GraphRAGIndex:
     def obter_resumo_global_por_tipo(self, palavra_chave_programa: str) -> str:
         """
         Retorna listas consolidadas de todos os Problemas únicos, Recomendações únicas
-        e Órgãos envolvidos nos achados de um programa (filtrado por palavra-chave
-        no documento de origem, ex: 'pnae', 'bpc', 'previdurb').
-        Use esta ferramenta para entender o panorama geral de um programa.
+        e Órgãos envolvidos nos achados de um programa.
         """
+        if not self.driver: return "Erro: Sem conexão com Neo4j."
+        
         keyword_lower = palavra_chave_programa.lower()
-        problemas = set()
-        recomendacoes = set()
-        orgaos = set()
-        count = 0
-
-        for node_id, data in self.grafo.nodes(data=True):
-            if data.get("type") != "Achado":
-                continue
-            origem = data.get("arquivo_origem", "") or ""
-            if keyword_lower not in origem.lower():
-                continue
-            count += 1
-            for neighbor in self.grafo.neighbors(node_id):
-                ntype = self.grafo.nodes[neighbor].get("type")
-                nname = self.grafo.nodes[neighbor].get("name", "")
-                if ntype == "Problema":
-                    problemas.add(nname)
-                elif ntype == "Recomendacao":
-                    recomendacoes.add(nname)
-                elif ntype == "Orgao":
-                    orgaos.add(nname)
+        
+        query = """
+        MATCH (a:Achado)
+        WHERE toLower(a.arquivo_origem) CONTAINS $keyword
+        OPTIONAL MATCH (a)-[:CONSTATADO_EM]->(o:Orgao)
+        OPTIONAL MATCH (a)-[:APRESENTA_PROBLEMA]->(p:Problema)
+        OPTIONAL MATCH (a)-[:SUGERE_RECOMENDACAO]->(r:Recomendacao)
+        RETURN count(DISTINCT a) AS count_achados,
+               collect(DISTINCT o.name) AS orgaos,
+               collect(DISTINCT p.name) AS problemas,
+               collect(DISTINCT r.name) AS recomendacoes
+        """
+        
+        with self.driver.session() as session:
+            result = session.run(query, keyword=keyword_lower).single()
+            count = result["count_achados"]
+            orgaos = result["orgaos"]
+            problemas = result["problemas"]
+            recomendacoes = result["recomendacoes"]
+            
+        # Remover valores None se houver
+        orgaos = [x for x in orgaos if x]
+        problemas = [x for x in problemas if x]
+        recomendacoes = [x for x in recomendacoes if x]
 
         if count == 0:
             return f"Nenhum achado encontrado para '{palavra_chave_programa}'."
@@ -221,31 +164,54 @@ class GraphRAGIndex:
         return "\n".join(md)
 
     def obter_conexoes_do_no(self, node_id: str) -> list:
-        """Retorna todos os vizinhos diretos e suas relações para um determinado nó usando NetworkX."""
+        """Retorna todos os vizinhos diretos e suas relações para um determinado nó usando Neo4j."""
+        if not self.driver: return []
+        
+        query = """
+        MATCH (n {id: $node_id})-[r]-(vizinho)
+        RETURN type(r) AS relation, vizinho.id AS target_id, vizinho.name AS target_name, labels(vizinho)[0] AS target_type
+        """
+        
         connections = []
-        if node_id in self.grafo:
-            for neighbor in self.grafo.neighbors(node_id):
-                edge_data = self.grafo.get_edge_data(node_id, neighbor)
-                neighbor_node = self.grafo.nodes[neighbor]
+        with self.driver.session() as session:
+            result = session.run(query, node_id=node_id)
+            for record in result:
                 connections.append({
-                    "target_id": neighbor,
-                    "target_name": neighbor_node.get("name"),
-                    "target_type": neighbor_node.get("type"),
-                    "relation": edge_data.get("relation", "RELACIONADO")
+                    "target_id": record["target_id"],
+                    "target_name": record["target_name"],
+                    "target_type": record["target_type"],
+                    "relation": record["relation"]
                 })
         return connections
 
     # --- 3. Geração de Relatórios (Markdown) ---
     def obter_subgrafo_local_markdown(self, node_id: str) -> str:
         """Retorna uma representação legível em Markdown do nó e seus vizinhos imediatos."""
-        if node_id not in self.grafo:
-            return f"Nó '{node_id}' não encontrado."
+        if not self.driver: return "Erro: Sem conexão com Neo4j."
+        
+        query = """
+        MATCH (n {id: $node_id})
+        RETURN n.name AS name, labels(n)[0] AS type, properties(n) AS props
+        """
+        
+        with self.driver.session() as session:
+            result = session.run(query, node_id=node_id).single()
+            if not result:
+                return f"Nó '{node_id}' não encontrado no Neo4j."
+                
+            node = {
+                "name": result["name"],
+                "type": result["type"]
+            }
+            props = result["props"]
             
-        node = self.grafo.nodes[node_id]
         md = [f"### Nó: {node['name']} ({node['type']})"]
         
-        # Propriedades do nó
-        props = {k: v for k, v in node.items() if k not in ("name", "type")}
+        if "embedding" in props: del props["embedding"]
+        if "name" in props: del props["name"]
+        if "type" in props: del props["type"]
+        if "id" in props: del props["id"]
+        
         if props:
             md.append("**Propriedades:**")
             for k, v in props.items():
@@ -254,7 +220,7 @@ class GraphRAGIndex:
             md.append("")
             
         # Conexões
-        connections = self.get_node_connections(node_id)
+        connections = self.obter_conexoes_do_no(node_id)
         if connections:
             md.append("**Conexões Diretas (Relações):**")
             for conn in connections:
@@ -306,74 +272,50 @@ class GraphRAGIndex:
                 
                 if achados_conectados:
                     node_md.append(f"**Achados Conectados ({len(achados_conectados)}):**")
-                    for conn in achados_conectados[:10]:
-                        achado_node = self.grafo.nodes[conn["target_id"]]
-                        # Texto completo — sem truncamento para preservar rastreabilidade
-                        node_md.append(f"- **{conn['target_name']}** (Fonte: {achado_node.get('arquivo_origem','N/A')}, Pág: {achado_node.get('pagina','N/A')})")
-                        node_md.append(f"  - Achado: {achado_node.get('texto', '')}")
-                        node_md.append(f"  - Evidência: *{achado_node.get('evidencia', '')}*")
+                    
+                    # Para obter texto e evidencia dos achados conectados
+                    achados_ids = [c["target_id"] for c in achados_conectados[:10]]
+                    q_achados = """
+                    MATCH (a:Achado)
+                    WHERE a.id IN $ids
+                    RETURN a.id AS id, a.name AS name, a.texto AS texto, a.evidencia AS evidencia, a.arquivo_origem AS arquivo_origem, a.pagina AS pagina
+                    """
+                    with self.driver.session() as session:
+                        res_achados = session.run(q_achados, ids=achados_ids)
+                        for r in res_achados:
+                            node_md.append(f"- **{r['name']}** (Fonte: {r['arquivo_origem']}, Pág: {r['pagina']})")
+                            node_md.append(f"  - Achado: {r['texto']}")
+                            node_md.append(f"  - Evidência: *{r['evidencia']}*")
                 
                 reports.append("\n".join(node_md))
                 
         return "\n\n---\n\n".join(reports)
 
-    def encontrar_caminho_entre_entidades(self, query_a: str, query_b: str) -> str:
-        """
-        Calcula o caminho mais curto (se houver) no grafo do NetworkX entre duas entidades
-        encontradas por termos de busca. Útil para descobrir conexões indiretas.
-        """
-        nodes_a = self.buscar_nos(query_a)
-        nodes_b = self.buscar_nos(query_b)
-        
-        if not nodes_a:
-            return f"Nenhuma entidade correspondente a '{query_a}' foi encontrada."
-        if not nodes_b:
-            return f"Nenhuma entidade correspondente a '{query_b}' foi encontrada."
-            
-        node_id_a = nodes_a[0]["id"]
-        node_id_b = nodes_b[0]["id"]
-        
-        try:
-            # Algoritmo de Dijkstra/BFS do NetworkX para encontrar o caminho mais curto
-            path = nx.shortest_path(self.grafo, source=node_id_a, target=node_id_b)
-            path_desc = []
-            for i in range(len(path)):
-                node_id = path[i]
-                node_data = self.grafo.nodes[node_id]
-                path_desc.append(f"({node_data.get('type')}) **{node_data.get('name')}**")
-                
-                if i < len(path) - 1:
-                    edge_data = self.grafo.get_edge_data(node_id, path[i+1])
-                    path_desc.append(f"  --[{edge_data.get('relation')}]-->  ")
-                    
-            return f"### Caminho de Relação Encontrado:\n" + "".join(path_desc)
-        except nx.NetworkXNoPath:
-            return f"Não há caminho direto ou indireto conectando '{nodes_a[0]['name']}' e '{nodes_b[0]['name']}' no grafo."
-        except Exception as e:
-            return f"Erro ao calcular o caminho: {e}"
-
     def obter_estatisticas(self) -> str:
-        """Retorna estatísticas gerais do grafo em Markdown."""
-        type_counts = defaultdict(int)
-        for _, data in self.grafo.nodes(data=True):
-            type_counts[data["type"]] += 1
-            
-        total_edges = self.grafo.number_of_edges()
+        """Retorna estatísticas gerais do Neo4j em Markdown."""
+        if not self.driver: return "Erro: Sem conexão com Neo4j."
         
+        q_stats = """
+        MATCH (n)
+        RETURN labels(n)[0] AS type, count(n) AS count
+        """
+        q_edges = "MATCH ()-[r]->() RETURN count(r) AS total_edges"
+        
+        type_counts = defaultdict(int)
+        total_edges = 0
+        
+        with self.driver.session() as session:
+            for record in session.run(q_stats):
+                if record["type"]:
+                    type_counts[record["type"]] += record["count"]
+            total_edges = session.run(q_edges).single()["total_edges"]
+            
         stats = [
-            "### Estatísticas do Grafo de Conhecimento (NetworkX)",
-            f"- **Total de Nós**: {self.grafo.number_of_nodes()}",
+            "### Estatísticas do Grafo de Conhecimento (Neo4j)",
+            f"- **Total de Nós**: {sum(type_counts.values())}",
             f"- **Total de Relações Únicas (Arestas)**: {total_edges}"
         ]
         for ntype, count in type_counts.items():
             stats.append(f"  - Nós do tipo `{ntype}`: {count}")
             
-        orgaos = [data["name"] for _, data in self.grafo.nodes(data=True) if data["type"] == "Orgao"]
-        if orgaos:
-            stats.append(f"- **Órgãos Identificados**: {', '.join(sorted(orgaos))}")
-            
-        docs = [data["name"] for _, data in self.grafo.nodes(data=True) if data["type"] == "Documento"]
-        if docs:
-            stats.append(f"- **Documentos de Origem**: {', '.join(sorted(docs))}")
-
         return "\n".join(stats)

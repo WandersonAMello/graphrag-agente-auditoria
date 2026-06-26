@@ -1,20 +1,35 @@
-# Entendendo o `graph_index.py` (A Biblioteca Estrutural)
+# graph_index.py (O Pesquisador de Arquivos e Neo4j)
 
-Este arquivo é a verdadeira base de dados em memória do projeto. Ele usa a biblioteca matemática **NetworkX** para criar a teia de aranha invisível que conecta todos os dados. 
+## O que esse arquivo faz?
+Este módulo atua como o **cliente de comunicação com o Neo4j**. 
 
-## Principais Responsabilidades:
+Sua única responsabilidade é traduzir as perguntas estruturais do Agente em queries nativas **Cypher** (a linguagem de consultas do Neo4j), enviar o comando para o banco de dados e formatar o retorno (Nós e Relacionamentos) em textos estruturados (Markdown) para a Inteligência Artificial ler e analisar.
 
-### 1. Ingestão e Montagem (Tradução de Linhas para Nós)
-Na inicialização (`_carregar_dados`), ele abre aquele arquivo achatado (`resultado_entidades_final.json`) e faz o "desmembramento" inteligente:
-- Para cada item, ele quebra em 5 peças (Nós): **Achado**, **Órgão**, **Problema**, **Recomendação**, e **Documento**.
-- Ele "amarra" um barbante invisível entre eles (Arestas), como `(Achado) --APRESENTA_PROBLEMA--> (Problema)`.
+## A estrutura interna (Os 3 Blocos de Responsabilidade)
 
-### 2. Ferramentas de "Query" Estrutural (As Buscas)
-Ele expõe vários métodos específicos que navegam por esses barbantes:
-- `buscar_nos()`: Uma busca simples por texto. Procura "CadÚnico" e acha o nó certo.
-- `consultar_subgrafo_local()`: Acha um nó, e então puxa o barbante para ver todos os seus vizinhos imediatos (ex: Acha o Órgão INSS, e puxa todos os Problemas e Achados dele).
-- `obter_todos_achados_por_programa()`: Ferramenta brutal que varre todo o grafo pegando literalmente *qualquer coisa* que cruze com o nome de um programa. Agrupa problemas e recomendações numa "cesta" só.
+O arquivo é organizado em 3 áreas de responsabilidade principais:
+
+### 1. Conexão com o Neo4j (O Boot)
+A classe `GraphRAGIndex` cria uma sessão de comunicação persistente e segura com o banco Neo4j (local ou hospedado em nuvem):
+- A conexão é autenticada através das variáveis de ambiente (`NEO4J_URI`, `USER` e `PASSWORD`), mantendo a segurança da aplicação.
+- A carga do componente é instantânea, dependendo unicamente da validação de acesso ao servidor.
+
+### 2. Ferramentas de "Query" Estrutural (As Buscas Cypher)
+O coração operacional do arquivo. São métodos que convertem a necessidade analítica do agente em comandos de extração velozes:
+*   `buscar_nos(termo)`: Vai no banco e traz os Nós cujas propriedades batem com um termo de busca.
+*   `obter_todos_achados_por_programa(termo)`: Executa uma query complexa (Cypher) que cruza Achados, Problemas, Órgãos e Recomendações de um programa governamental em uma única varredura otimizada.
+*   `obter_conexoes_do_no(node_id)`: Responsável por realizar saltos topológicos pelo grafo, identificando os relacionamentos adjacentes a uma entidade (`MATCH (n)-[r]-(m)`).
 
 ### 3. Geração de Relatórios (Markdown)
-Assim como o `embeddings.py`, os LLMs adoram ler listas bem formatadas em **Markdown** (`#`, `##`, `- **Negrito**`).
-Para cada uma das buscas acima, o `graph_index.py` converte a saída do NetworkX (que é um código Python feio) em um texto impecável, formatado e limpo, pronto para ser lido e compreendido pelo LLM.
+Os dados retornam do Neo4j em formato de dicionários nativos brutos (JSON/Python Objects). O terceiro bloco é responsável por parsear esses retornos e "imprimir" textos que os Modelos de Linguagem possam digerir com precisão.
+*   `obter_subgrafo_local_markdown`
+*   `consultar_subgrafo_local`
+
+Eles pegam propriedades matemáticas ou estruturais e as transformam em formatações amigáveis:
+```markdown
+### Nó: INSS
+- **Centralidade**: 0.98
+**Conexões:**
+- (Achado) Falha no repasse
+```
+Isso consolida o pacote de contexto (Context Window) que será enviado ao Agente para a elaboração do raciocínio final.

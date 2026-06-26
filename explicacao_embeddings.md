@@ -1,22 +1,27 @@
-# Entendendo o `embeddings.py` (O Motor de Significado)
+# embeddings.py (O Tradutor e o Neo4j Vector Index)
 
-Se o Grafo é responsável pela estrutura (quem se conecta com quem), este arquivo é o responsável pelo **Significado** (compreensão de texto). Ele é o motor de busca vetorial do projeto.
+## O que esse arquivo faz?
+Este componente é a **camada de interação semântica** entre o nosso Agente (LLM) e o Banco de Dados.
 
-## Principais Responsabilidades:
+O módulo atua transformando a *intenção da pergunta* (a abstração linguística) do usuário em cálculos numéricos compreensíveis ao Banco de Dados, delegando todo o peso computacional de varredura para a infraestrutura avançada do Neo4j.
 
-### 1. Criação de Embeddings (Vetorização)
-O LLM não "lê" palavras da mesma forma que nós. Ele lê números. O processo de "Embedding" pega o texto completo de um Achado (incluindo problema, evidência, órgão e recomendação) e o transforma em uma enorme lista de números (um **Vetor de 3072 dimensões**, no caso do modelo Google).
-- Se dois textos falam sobre o mesmo assunto (ex: "comida para escola" e "merenda"), seus números (vetores) ficam próximos matematicamente.
+## A estrutura interna (Os 4 Blocos de Responsabilidade)
 
-### 2. Cacheamento (Economia e Velocidade)
-Para não ter que gastar tempo e créditos de API traduzindo o mesmo texto em números toda vez que você liga o sistema, a função `construir_ou_carregar()` salva tudo num arquivo de cache (`..._embeddings_cache.json`). Se o arquivo existe, ele só carrega na memória, tornando a subida do agente instantânea.
+O arquivo possui uma responsabilidade bastante especializada focada em velocidade e indexação vetorial:
 
-### 3. Busca por Similaridade (Cosine Similarity)
-Quando o usuário faz uma pergunta, o código da função `busca_semantica`:
-1. Transforma a pergunta do usuário em números (vetor).
-2. Usa a matemática da **Similaridade de Cosseno** (`_cosine_similarity`) para calcular o ângulo entre a pergunta e todos os achados do banco de dados. 
-3. Se o ângulo for muito pequeno, significa que os assuntos são parecidos (Score alto).
-4. Retorna os top K resultados (geralmente os 8 mais parecidos) para o agente ler.
+### 1. Criação de Embeddings (Vetorização da Query)
+A primeira ação do sistema mediante uma consulta baseada em sentido/significado (Busca Semântica) é a vetorização.
+O arquivo chama a API de Embeddings (Gemini), processa a frase do usuário (Ex: *"Quais falhas de governança?"*) e extrai seu vetor (array multidimensional de 3072 posições).
+
+### 2. Validação da Conexão e Indexação
+Este bloco verifica se a comunicação cliente-servidor com o Neo4j está operante. Todos os embeddings (histórico de auditoria, problemas, etc.) são hospedados e pré-calculados permanentemente como propriedades nos Nós hospedados no servidor de banco de dados.
+
+### 3. Busca por Similaridade (Neo4j Native Vector Search)
+Onde ocorre a mágica do processamento escalável:
+Em vez de cruzar arrays numéricos localmente consumindo Memória RAM, o script apenas manda a matriz gerada no passo 1 para o servidor Neo4j através do comando otimizado `db.index.vector.queryNodes()`. 
+
+O Neo4j, por ser otimizado para operações baseadas em grafos e vetores, cruza matematicamente as posições internamente, rastreia as arestas coligadas aos achados (relacionamentos com Órgãos e Problemas) e devolve o conjunto final de dados com o respectivo **Score** (grau de similaridade cosseno).
 
 ### 4. Formatação para o Agente
-A função `busca_semantica_formatada` pega esses resultados matemáticos e os empacota em um lindo formato **Markdown** legível, pronto para ser injetado no cérebro do Agente (LLM) ler e montar a resposta.
+Acompanhando a premissa de `graph_index.py`, este bloco final intercepta os dicionários brutos devolvidos pelo Neo4j e os processa para uma formatação textualmente amigável.
+Gera um Markdown pontual, detalhando as fontes (Órgão, Arquivo, Página) e os Textos Auditados para alimentar a *Context Window* do Investigador (LLM).
